@@ -15,3 +15,8 @@ lean_lib Research where
     `GeneralCyclicBridge, `GeneralCommutation, `GeneralSnakeProduct,
     `GeneralBounds, `GeneralStructure, `GeneralSeeded,
     `PaperStatementAudit, `Solution]
+
+-- Comparator must be able to build the independent specification by name.
+-- It is not part of the default proved-development target.
+lean_lib Challenge where
+  roots := #[`Challenge]

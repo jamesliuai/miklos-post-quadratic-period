@@ -69,5 +69,5 @@ has been created by this preparation.
 
 Keep the private status link. When Palomar finishes its mechanical and
 editorial checks, review the actual report and any requested changes. Final
-registration is a separate public-publication decision requiring approval of
+registration is a separate publication decision requiring approval of
 that report. Technical preparation does not authorize that decision.

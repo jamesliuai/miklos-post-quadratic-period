@@ -1,6 +1,6 @@
 {
   "verification_status": "passed",
-  "started_at_utc": "2026-11-29T04:33:30.972473+00:00",
+  "started_at_utc": "2026-11-29T04:37:27.961179+00:00",
   "module_order": [
     "QuadraticPeriod",
     "ExactCover",
@@ -2051,7 +2051,7 @@
   },
   "lean_version": "Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
   "tooling_sha256": {
-    "lakefile.lean": "042474ccc6944f09ec9aebd7ddf04acc0e3e574f56fb44ad9f0ca9c77135dcb7",
+    "lakefile.lean": "7bd0abb1e407e8a630ca0095f0e1e7ff94b82547873444577e0d1e6868d269af",
     "lake-manifest.json": "e19c5d0973e6c496ec472a399b1e57c454688761bfa780c48ab25bdb9a8a428d",
     "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
     "scripts/verify_all.py": "c8006ea4a51ea4fac1318b010e459d503f104f17f2f9742cda2db7e4b85349b9",
@@ -2096,7 +2096,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 5.932381209015148,
+    "elapsed_seconds": 6.117441041016718,
     "olean_sha256": "8dfd62e5c7ebe936b7f6daeef1a460588c5e9c33561d53bf14d0b356aaa418a7"
   },
   "ExactCover.lean": {
@@ -2121,7 +2121,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.3197960420220625,
+    "elapsed_seconds": 2.4275640830164775,
     "olean_sha256": "889d2471b2e2c651641db8b8a1a082fff73f2de2192f71173ff2fd6fb12b746b"
   },
   "SeedBridge.lean": {
@@ -2159,7 +2159,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.418738874985138,
+    "elapsed_seconds": 2.4045560410013422,
     "olean_sha256": "6c4cb6bfd3ff53a99980e33b964486b4687d782b3fbf8e3fb0e3cb487ca1a420"
   },
   "AdditiveLocal.lean": {
@@ -2191,7 +2191,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.494754416984506,
+    "elapsed_seconds": 2.8134517500002403,
     "olean_sha256": "d15b1908523b1c96a0a349819cf3f773c478cbe0ccc92496c9e098b45535e220"
   },
   "AdditiveConnected.lean": {
@@ -2211,7 +2211,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.4235304160101805,
+    "elapsed_seconds": 2.4025268749974202,
     "olean_sha256": "0258b4b58d884173e851c6dd2214d3a0db96521f18554f46b570370d462ba0f3"
   },
   "AdditiveAlgebra.lean": {
@@ -2248,7 +2248,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 3.6173134999989998,
+    "elapsed_seconds": 3.758841417002259,
     "olean_sha256": "83d464abf679f5d76a831c2afac298b5dd332b44cae7674432cd7291baabdee6"
   },
   "AdditivePeriod.lean": {
@@ -2268,7 +2268,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 3.912561542005278,
+    "elapsed_seconds": 3.9370153750060126,
     "olean_sha256": "e741ac5a5ee604c3c2052a4c3b989b5a7b3f1a98a83728c6148b1b21f2fb9df7"
   },
   "AdditiveLift.lean": {
@@ -2300,7 +2300,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.272519457997987,
+    "elapsed_seconds": 2.3287714580073953,
     "olean_sha256": "53be86baf7909421d3c4dc274de263204c2ccaad0974ccd1b0e52a5815e2bd00"
   },
   "AdditiveSeeded.lean": {
@@ -2320,7 +2320,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.2589325000008103,
+    "elapsed_seconds": 2.4383872080070432,
     "olean_sha256": "75b916a3397238cad74cabbeb5e102a196346c7f72ba96ae8af81bcf99c1ab05"
   },
   "GeneralConnected.lean": {
@@ -2348,7 +2348,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.7026584160048515,
+    "elapsed_seconds": 2.7118160410027485,
     "olean_sha256": "ed6d2ef5226c18da33502ccd837507e3ee3f6c0f6c3ae21d22bc66167e5c7859"
   },
   "GeneralFinite.lean": {
@@ -2373,7 +2373,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.417263291979907,
+    "elapsed_seconds": 2.266667582996888,
     "olean_sha256": "bec2c1e0ff8e3da9b246cd6f5e58fd79704de9df198766c564745d00067334ff"
   },
   "GeneralLocal.lean": {
@@ -2398,7 +2398,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.789825582993217,
+    "elapsed_seconds": 2.6599658750055823,
     "olean_sha256": "3c84fb715804bd6f605493b2b684a9faca72bd249b28219e33d354f1d62e4306"
   },
   "GeneralCyclicBridge.lean": {
@@ -2432,7 +2432,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.423508165986277,
+    "elapsed_seconds": 2.3171775419905316,
     "olean_sha256": "b5805a621dc9d636fc5e5f340e4d759e40dbb379c9f89c3ae3602a657bda1cfa"
   },
   "GeneralCommutation.lean": {
@@ -2472,7 +2472,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.9453977910161484,
+    "elapsed_seconds": 2.784468708006898,
     "olean_sha256": "ed5dc5d9d7449e11a31989b6e626fa5ac4f0e8a809b6b7e6ff25f0087d9932f4"
   },
   "GeneralSnakeProduct.lean": {
@@ -2517,7 +2517,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 3.5546331249934155,
+    "elapsed_seconds": 3.458496707986342,
     "olean_sha256": "e8b2ed2340a796fc8c1c108a670d5dadd5b93fbaa6e4d90c0b87732db9de6e3d"
   },
   "GeneralBounds.lean": {
@@ -2557,7 +2557,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.525843832991086,
+    "elapsed_seconds": 2.453020999993896,
     "olean_sha256": "de5654d5a1d73adf3a50f2d7ff72146e76747798f2241196fb8f97c118fd0405"
   },
   "GeneralStructure.lean": {
@@ -2577,7 +2577,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.2723395409993827,
+    "elapsed_seconds": 2.3145778340112884,
     "olean_sha256": "c295553868138ac673ed4177aca11fab35b116833371c1b35a95eb115b4553d9"
   },
   "GeneralSeeded.lean": {
@@ -2607,7 +2607,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.575834290997591,
+    "elapsed_seconds": 2.5157605829881504,
     "olean_sha256": "ee13c5b8e893820dc3806c80eddbc890eff08e89a5c32d933d151937a23344de"
   },
   "PaperStatementAudit.lean": {
@@ -2636,7 +2636,7 @@
         "propext"
       ]
     ],
-    "elapsed_seconds": 2.768825790990377,
+    "elapsed_seconds": 2.848691916995449,
     "olean_sha256": "dab73dbebc8cfe831a71c414f84db880fe917da2fe246c6c15e8662680d06c96"
   },
   "Solution.lean": {
@@ -2645,7 +2645,7 @@
     "compiler_output": "",
     "exit_code": 0,
     "dependency_reports": [],
-    "elapsed_seconds": 2.2018610420054756,
+    "elapsed_seconds": 2.2493807499995455,
     "olean_sha256": "e1d476850b213ffe35652b49d9c920ea84ee661ce52e9597606435af9b8b92ca"
   },
   "final_theorems": {
@@ -2766,6 +2766,6 @@
     "word_sha256": "f0090cdec9ba92aea4b688006b0ffb42a2469e5599f48ce615c7906789e71581"
   },
   "conjecture4_exact_statement": "proved",
-  "finished_at_utc": "2026-11-29T04:35:05.499749+00:00",
-  "elapsed_seconds": 94.52740616697702
+  "finished_at_utc": "2026-11-29T04:39:02.183605+00:00",
+  "elapsed_seconds": 94.22109041598742
 }

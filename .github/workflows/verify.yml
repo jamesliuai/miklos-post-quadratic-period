@@ -35,6 +35,10 @@ jobs:
         run: |
           export ELAN_HOME="$PWD/.tools/elan"
           export PATH="$ELAN_HOME/bin:$PATH"
+          prefix=$(lean --print-prefix)
+          sha256sum "$prefix/bin/lean" "$prefix/bin/lake" \
+            "$prefix/bin/leanexport" "$prefix/bin/leanchecker" \
+            "$prefix/bin/nanoda_bin" "$prefix/bin/con-ron" > results/local-kernel-sha256.txt
           set -o pipefail
           bash scripts/verify-comparator.sh 2>&1 | tee results/local-comparator.log
       - name: Preserve the verification report
@@ -45,6 +49,7 @@ jobs:
           path: |
             results/local-verification.json
             results/local-comparator.log
+            results/local-kernel-sha256.txt
           if-no-files-found: warn
           retention-days: 90
 

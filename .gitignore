@@ -32,6 +32,7 @@ sat_search
 /results/local-submission-check.json
 /results/local-comparator.log
 /results/local-license.json
+/results/local-kernel-sha256.txt
 
 # Downloaded third-party paper and rendered review pages (link to the source).
 /results/recheck_20261128/*.pdf

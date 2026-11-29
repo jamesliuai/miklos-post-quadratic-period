@@ -1,4 +1,8 @@
-import AdditiveLocal
+module
+
+public import AdditiveLocal
+
+@[expose] public section
 
 namespace MiklosPost.Additive
 namespace Config
@@ -166,9 +170,9 @@ lemma coverLabel_eq_origin {α : Type*} (C : Config) (f : ℤ → ℤ → α)
   have hx : ∀ x : ℤ, C.coverLabel f x y = C.coverLabel f 0 y := by
     intro x
     induction x using Int.induction_on with
-    | hz => rfl
-    | hp n ih => exact (C.coverLabel_unit_steps f hf n y).1.trans ih
-    | hn n ih =>
+    | zero => rfl
+    | succ n ih => exact (C.coverLabel_unit_steps f hf n y).1.trans ih
+    | pred n ih =>
       have h := (C.coverLabel_unit_steps f hf (-(n:ℤ)-1) y).1
       have heq : -(n:ℤ)-1+1=-(n:ℤ) := by omega
       rw [heq] at h
@@ -176,9 +180,9 @@ lemma coverLabel_eq_origin {α : Type*} (C : Config) (f : ℤ → ℤ → α)
   have hy : ∀ y : ℤ, C.coverLabel f 0 y = C.coverLabel f 0 0 := by
     intro y
     induction y using Int.induction_on with
-    | hz => rfl
-    | hp n ih => exact (C.coverLabel_unit_steps f hf 0 n).2.trans ih
-    | hn n ih =>
+    | zero => rfl
+    | succ n ih => exact (C.coverLabel_unit_steps f hf 0 n).2.trans ih
+    | pred n ih =>
       have h := (C.coverLabel_unit_steps f hf 0 (-(n:ℤ)-1)).2
       have heq : -(n:ℤ)-1+1=-(n:ℤ) := by omega
       rw [heq] at h

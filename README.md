@@ -10,12 +10,14 @@
 
 The work was developed with substantial AI assistance. The recorded independent
 reviews are AI-agent audits; mechanical checks were performed by Lean and, in
-the archived Comparator run, Lean and Nanoda. No external human peer review,
+the historical Comparator run, Lean and Nanoda. No external human peer review,
 novelty certification, or endorsement by the original authors is claimed.
-The paper's state-map indexing typo and the Comparator platform adaptations
-are documented in [VERIFYING.md](VERIFYING.md). This Lean 4.19 snapshot needs a
-separate migration before current Palomar submission; see
-[PUBLICATION.md](PUBLICATION.md).
+The paper's state-map indexing typo and the verification history are documented
+in [VERIFYING.md](VERIFYING.md). This branch migrates the proof to Lean
+4.35.0-rc2 and the current Palomar starter workflow, including Lean, NanoDa,
+and con-ron replay. The original v1.0.0 release remains unchanged. See
+[PALOMAR.md](PALOMAR.md) for the submission fields and remaining personal steps.
+The submission portal is https://submit.palomar-registry.org/.
 
 The target is the statement that, for every positive triple `a < b < c` with `gcd(a,b,c)=1` and every binary seed of length `c`, the least eventual period of the winning sequence is strictly less than `c²`. The recurrence is `w(n)=1-w(n-a)w(n-b)w(n-c)`. See [Conjecture 4 in the original paper](https://arxiv.org/html/2312.02426#S7) and [the published version](https://link.springer.com/article/10.1007/s00182-024-00911-5). The latter numbers the independent-lane construction as Theorem 23.
 
@@ -82,7 +84,7 @@ MiklosPost.conjecture4_proved : MiklosPost.Conjecture4
 MiklosPost.published_conjecture4_proved : MiklosPost.PublishedConjecture4
 ```
 
-[formal_audit.md](formal_audit.md) audits equivalence with the published conjecture. All 18 modules have been freshly compiled with Lean 4.19.0 and Mathlib commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`, and the complete Lake build has passed. The final theorems depend only on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). No `sorry`, `admit`, custom axiom, or `native_decide` is used in the proof sources.
+[formal_audit.md](formal_audit.md) audits equivalence with the published conjecture. The current environment is Lean 4.35.0-rc2 and Mathlib commit `065356127b1dc0016f66b7283ce0ce2c4055aa55`. CI checks all 20 proof and statement modules, the Lake build, and the official Comparator workflow; inspect the run for the exact submitted SHA. The final theorems depend only on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). No `sorry`, `admit`, custom axiom, or `native_decide` is used in the proof sources.
 
 To reproduce the environment and checks:
 
@@ -92,15 +94,18 @@ python3 scripts/verify_all.py
 sh scripts/lean.sh build
 ```
 
-The verification script checks every pinned dependency, scans the proof sources, freshly compiles all 18 research modules plus the expanded statement bridge and Solution, audits theorem dependencies, and separately type-checks both final declarations against the unrestricted conjecture propositions. It also checks three archived cycles with the independent Python verifier. The publication run is recorded in [results/publication_20261128/verification.json](results/publication_20261128/verification.json); the earlier 18-module run remains in [results/formal_verification.json](results/formal_verification.json). Fresh runs write ignored `results/local-verification.json`. Any failed compilation or unexpected axiom fails verification. Tooling and dependencies live in ignored `.tools` and `.lake` directories.
+The verification script checks every pinned dependency, scans the proof sources, freshly compiles all 18 research modules plus the expanded statement bridge and Solution, audits theorem dependencies, and separately type-checks both final declarations against the unrestricted conjecture propositions. It also checks three archived cycles with the independent Python verifier. The publication run is recorded in [results/publication_20261128/verification.json](results/publication_20261128/verification.json); the earlier 18-module run remains in [results/formal_verification.json](results/formal_verification.json). Fresh runs write ignored `results/local-verification.json`, including the transitive Challenge import audit. CI artifacts are indexed by the exact source SHA. Any failed compilation or unexpected axiom fails verification. Tooling and dependencies live in ignored `.tools` and `.lake` directories.
 
 [Challenge.lean](Challenge.lean), [Solution.lean](Solution.lean), and
 [comparator.json](comparator.json) expose the independently stated comparison
-used by the historical audit. Challenge's deliberate holes and the archived
-negative-control fixtures are excluded from the proved dependency closure.
+used by both the historical and current checks. A signature-hash guard confirms
+that both theorem signatures match v1.0.0. Challenge's deliberate holes are
+excluded from the proved dependency closure. Historical Lean fixtures remain
+available at the immutable v1.0.0 commit; the migrated source tree contains only
+the current Lean project.
 See the [evidence index](results/README.md) for the complete research archive.
 
-The recorded full verification passed in 66.1 seconds. The subsequent Lake build passed in 17.9 seconds; its output and timing are in [results/lake_build.log](results/lake_build.log) and [results/lake_build.json](results/lake_build.json). These timings describe the recorded local runs and will vary on another machine.
+The historical Lean 4.19 full verification passed in 66.1 seconds. The subsequent Lake build passed in 17.9 seconds; its output and timing are in [results/lake_build.log](results/lake_build.log) and [results/lake_build.json](results/lake_build.json). These timings describe the recorded local runs and will vary on another machine.
 
 ## Computational evidence
 

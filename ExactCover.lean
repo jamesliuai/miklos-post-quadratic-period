@@ -1,5 +1,9 @@
-import Mathlib.Data.Complex.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace MiklosPost.ExactCover
 

@@ -38,21 +38,21 @@ paper, and seek expert mathematical review. The existing research note is
 [general_proof.md](general_proof.md). Contact with other researchers and
 external submissions are separate actions from publishing this repository.
 
-## Palomar compatibility
+## Palomar preparation migration
 
-The [current submission instructions](https://palomar-registry.org/how-to-submit),
-consulted on 2026-11-28, require a public full-commit snapshot, Challenge and
-Solution modules, Comparator configuration, formalization metadata, a license,
-and pinned dependencies. This repository supplies those artifacts.
+The separate `codex/palomar-registration` branch migrates the source to Lean
+4.35.0-rc2 with matching, pinned Mathlib. The v1.0.0 annotated tag object
+`8a01634ad7a6c57c1d3e841f9a2cf6f832363c17`, its source commit
+`6674abe8cbaf5a80036ffbd2b8667e29df43e802`, release description, and assets
+are preserved. No release is replaced and no tag is moved.
 
-**This Lean 4.19 snapshot is not yet ready for current Palomar intake.** The
-current rules also require a supported Lean version and the new `module`
-header format in every regular Lean source, including archived sources.
-The verified sources here use the older format. A future submission must
-migrate to a supported release, update imports and visibility, address archived
-fixtures, and rerun the proof and current Comparator workflow. The historical
-macOS check must not be represented as a current Palomar verification.
+The original archived Lean fixture copies are not active source in the
+migration snapshot. Their exact bytes and old environment are accessible in
+[v1.0.0](https://github.com/jamesliuai/miklos-post-quadratic-period/tree/6674abe8cbaf5a80036ffbd2b8667e29df43e802/results).
+Historical logs and source hashes are retained without being relabeled as
+verification of the new sources. To rerun those historical scripts, check out
+the original commit.
 
-`formalization.yaml` documents the present state and the known limitations.
-Preserve this publication snapshot when doing a migration; publish any
-migration as a separate commit or release with its own verification record.
+Current verification, provenance, and personal submission steps are described
+in [VERIFYING.md](VERIFYING.md) and [PALOMAR.md](PALOMAR.md). This is technical
+preparation; no Palomar editorial review or registration is claimed.

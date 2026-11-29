@@ -10,6 +10,7 @@ import argparse
 import time
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -20,8 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from verify import verify
 
-MATHLIB_COMMIT = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
-LEAN_TOOLCHAIN = "leanprover/lean4:v4.19.0"
+MATHLIB_COMMIT = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+LEAN_TOOLCHAIN = "leanprover/lean4:v4.35.0-rc2"
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 MODULES = [
     "QuadraticPeriod", "ExactCover", "SeedBridge",
@@ -32,7 +33,8 @@ MODULES = [
     "GeneralBounds", "GeneralStructure", "GeneralSeeded",
     "PaperStatementAudit", "Solution",
 ]
-FINAL_AUDIT = """import Solution
+FINAL_AUDIT = """module
+import Solution
 example : MiklosPost.Conjecture4 := MiklosPost.conjecture4_proved
 example : MiklosPost.PublishedConjecture4 := MiklosPost.published_conjecture4_proved
 #print axioms MiklosPost.conjecture4_proved
@@ -130,6 +132,58 @@ def audit_dependencies(name, output):
     return reports
 
 
+def audit_challenge_imports(manifest):
+    """Resolve every transitive header with Lean, allowing only the pinned closure."""
+    package_roots = {
+        (ROOT / manifest["packagesDir"] / p["name"]).resolve(): p["name"]
+        for p in manifest["packages"]
+    }
+    mathlib_root = next(p for p, name in package_roots.items() if name == "mathlib")
+    upstream = json.loads((mathlib_root / "lake-manifest.json").read_text())
+    actual = {p["name"]: (p["url"].removesuffix(".git"), p["rev"]) for p in manifest["packages"]}
+    expected = {p["name"]: (p["url"].removesuffix(".git"), p["rev"]) for p in upstream["packages"]}
+    if {k: v for k, v in actual.items() if k != "mathlib"} != expected:
+        raise VerificationFailure("Dependencies differ from canonical Mathlib's exact manifest closure")
+    if (mathlib_root / "lean-toolchain").read_text().strip() != LEAN_TOOLCHAIN:
+        raise VerificationFailure("Mathlib and project toolchains differ")
+    lean_root = Path(run(["sh", "scripts/lean.sh", "env", "lean", "--print-prefix"]).strip()).resolve()
+    search = [Path(p).resolve() for p in run(["sh", "scripts/lean.sh", "env", "printenv", "LEAN_SRC_PATH"]).strip().split(os.pathsep)]
+    search.append(lean_root / "src/lean")
+    pending = {ROOT / "Challenge.lean"}
+    visited = set()
+    provenance = {}
+    while pending:
+        batch = sorted(pending - visited)[:64]
+        if not batch:
+            break
+        pending.difference_update(batch)
+        visited.update(batch)
+        entries = json.loads(run(["sh", "scripts/lean.sh", "env", "lean", "--deps-json", *map(str, batch)]))["imports"]
+        if len(entries) != len(batch):
+            raise VerificationFailure("Lean returned an incomplete header audit")
+        for path, entry in zip(batch, entries):
+            if entry["errors"]:
+                raise VerificationFailure("Lean rejected an import header", file=str(path), errors=entry["errors"])
+            if path == ROOT / "Challenge.lean" and not entry["result"]["isModule"]:
+                raise VerificationFailure("Challenge is not a Lean module")
+            for item in entry["result"]["imports"]:
+                suffix = Path(*item["module"].split(".")).with_suffix(".lean")
+                resolved = next(((p / suffix).resolve() for p in search if (p / suffix).is_file()), None)
+                if resolved is None:
+                    raise VerificationFailure("Unresolved Challenge import", module=item["module"])
+                if resolved.is_relative_to(lean_root):
+                    origin = "Lean core"
+                else:
+                    origin = next((name for root, name in package_roots.items() if resolved.is_relative_to(root)), None)
+                if origin is None:
+                    raise VerificationFailure("Challenge imports a project-specific or unapproved source", file=str(resolved))
+                provenance[item["module"]] = origin
+                if resolved not in visited:
+                    pending.add(resolved)
+    return {"status": "passed", "source_count": len(visited), "modules": dict(sorted(provenance.items())),
+            "mathlib_manifest_closure": "exact match", "toolchain_match": True}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("results/local-verification.json"))
@@ -158,6 +212,7 @@ def main():
                 raise VerificationFailure("Dependency differs from pinned source", package=package["name"], actual=actual, changes=changes)
             records["dependencies"][package["name"]] = actual
         records["mathlib_commit"] = commit
+        records["challenge_import_closure"] = audit_challenge_imports(manifest)
         records["lean_version"] = run(["sh", "scripts/lean.sh", "env", "lean", "--version"]).strip()
         records["tooling_sha256"] = {
             name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()

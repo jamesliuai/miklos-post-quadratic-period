@@ -1,7 +1,11 @@
-import QuadraticPeriod
-import AdditiveLocal
-import AdditivePeriod
-import Mathlib.Data.Int.GCD
+module
+
+public import QuadraticPeriod
+public import AdditiveLocal
+public import AdditivePeriod
+public import Mathlib.Data.Int.GCD
+
+@[expose] public section
 
 namespace MiklosPost.Additive
 

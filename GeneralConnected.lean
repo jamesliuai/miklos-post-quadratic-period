@@ -1,5 +1,9 @@
-import Mathlib.Tactic
-import Mathlib.Data.ZMod.Basic
+module
+
+public import Mathlib.Tactic
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 namespace MiklosPost.GeneralConnected
 
@@ -63,14 +67,14 @@ structure LabelInvariant {α : Type*} (C : Config G) (f : G → α) : Prop where
   bc0 : ∀ {x}, C.L x → C.L (x+C.b+C.c) → f x=f (x+C.b+C.c)
   bc1 : ∀ {x}, C.L x → C.L (x+C.b+C.c-C.a) → f x=f (x+C.b+C.c-C.a)
 
-def rotate (C : Config G) : Config G where
+abbrev rotate (C : Config G) : Config G where
   a := C.b
   b := C.c
   c := C.a
   L := C.L
   rule x := by have h := C.rule x; tauto
 
-def swapBC (C : Config G) : Config G where
+abbrev swapBC (C : Config G) : Config G where
   a := C.a
   b := C.c
   c := C.b

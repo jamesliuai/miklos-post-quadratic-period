@@ -1,5 +1,9 @@
-import QuadraticPeriod
-import Mathlib.Data.Fintype.Pigeonhole
+module
+
+public import QuadraticPeriod
+public import Mathlib.Data.Fintype.Pigeonhole
+
+@[expose] public section
 
 namespace MiklosPost
 

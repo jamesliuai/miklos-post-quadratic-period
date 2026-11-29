@@ -1,7 +1,11 @@
-import GeneralStructure
-import GeneralCyclicBridge
-import GeneralBounds
-import AdditiveSeeded
+module
+
+public import GeneralStructure
+public import GeneralCyclicBridge
+public import GeneralBounds
+public import AdditiveSeeded
+
+@[expose] public section
 
 /-!
 Proof of the exact original Conjecture 4 of Miklós--Post (arXiv:2312.02426).

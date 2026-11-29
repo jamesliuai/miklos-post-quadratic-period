@@ -28,3 +28,16 @@ by the successful native run, as the accompanying report explains.
 
 Normal verification writes `local-verification.json`, which is ignored by Git,
 so reproducing the checks does not overwrite the published evidence.
+
+## Migration boundary
+
+All reports above describe the Lean 4.19 research/publication snapshot unless
+explicitly marked otherwise. The old Lean fixture files and nested Comparator
+project were removed from the current submission source tree rather than
+rewritten under their historical hashes. Their original contents, configurations,
+and reproduction scripts remain together at
+https://github.com/jamesliuai/miklos-post-quadratic-period/tree/6674abe8cbaf5a80036ffbd2b8667e29df43e802/results
+
+Current runs produce `local-verification.json`, `local-submission-check.json`,
+`local-comparator.log`, and `local-license.json`. These local outputs are ignored;
+GitHub Actions publishes them as artifacts named with the exact source SHA.

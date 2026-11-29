@@ -1,5 +1,9 @@
-import Mathlib.Tactic
-import Mathlib.GroupTheory.OrderOfElement
+module
+
+public import Mathlib.Tactic
+public import Mathlib.GroupTheory.OrderOfElement
+
+@[expose] public section
 
 /-! Generic group-action and numerical lemmas for the three-snake proof.
 All geometric, label, transitivity, and primitivity hypotheses are explicit.
@@ -11,13 +15,13 @@ theorem invariant_zpow {X Y : Type*} (U : Equiv.Perm X) (f : X → Y)
     (hf : ∀ x, f (U x) = f x) (m : ℤ) : ∀ x, f ((U^m) x) = f x := by
   have hi : ∀ x, f (U⁻¹ x) = f x := by
     intro x
-    simpa only [Equiv.Perm.apply_inv_self] using (hf (U⁻¹ x)).symm
+    simpa only [Equiv.Perm.inv_def, Equiv.apply_symm_apply] using (hf (U⁻¹ x)).symm
   induction m using Int.induction_on with
-  | hz => intro x; simp
-  | hp n ih =>
+  | zero => intro x; simp
+  | succ n ih =>
       intro x
       simpa only [zpow_add, zpow_one, Equiv.Perm.mul_apply, ih, hf]
-  | hn n ih =>
+  | pred n ih =>
       intro x
       simpa only [sub_eq_add_neg, zpow_add, zpow_neg_one, Equiv.Perm.mul_apply, ih, hi]
 
@@ -215,17 +219,17 @@ theorem cardinality_of_rectangular_stabilizer {X : Type*} [Fintype X]
       · change (L₀:ℤ) ∣ r.1-g.1
         rw [hr₀]
         refine ⟨-(g.1/L₀),?_⟩
-        have h := Int.emod_add_ediv g.1 L₀
+        have h := Int.emod_add_mul_ediv g.1 L₀
         nlinarith
       · change (L₁:ℤ) ∣ r.2.1-g.2.1
         rw [hr₁]
         refine ⟨-(g.2.1/L₁),?_⟩
-        have h := Int.emod_add_ediv g.2.1 L₁
+        have h := Int.emod_add_mul_ediv g.2.1 L₁
         nlinarith
       · change (L₂:ℤ) ∣ r.2.2-g.2.2
         rw [hr₂]
         refine ⟨-(g.2.2/L₂),?_⟩
-        have h := Int.emod_add_ediv g.2.2 L₂
+        have h := Int.emod_add_mul_ediv g.2.2 L₂
         nlinarith
     refine ⟨(r₀,r₁,r₂),?_⟩
     change act r x₀ = x

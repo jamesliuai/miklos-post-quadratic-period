@@ -29,6 +29,9 @@ sat_search
 /dist/
 /results/local-verification.json
 /results/local-build.log
+/results/local-submission-check.json
+/results/local-comparator.log
+/results/local-license.json
 
 # Downloaded third-party paper and rendered review pages (link to the source).
 /results/recheck_20261128/*.pdf

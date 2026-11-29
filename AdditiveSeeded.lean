@@ -1,5 +1,9 @@
-import SeedBridge
-import AdditiveLift
+module
+
+public import SeedBridge
+public import AdditiveLift
+
+@[expose] public section
 
 /-!
 Complete proof of the ADDITIVE SUBCLASS of Miklós--Post Conjecture 4.

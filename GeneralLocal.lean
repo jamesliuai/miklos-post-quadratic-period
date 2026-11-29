@@ -1,5 +1,9 @@
-import GeneralConnected
-import GeneralFinite
+module
+
+public import GeneralConnected
+public import GeneralFinite
+
+@[expose] public section
 
 namespace MiklosPost.GeneralConnected
 
@@ -248,7 +252,7 @@ lemma uv_square (C : Config G) [Finite G] (x : C.Zero)
   exact ⟨hh,C.uv_commute_of_flags x hu (hh.trans hv.symm)⟩
 
 /-- Exchange the first two directions. -/
-def swapAB (C : Config G) : Config G where
+abbrev swapAB (C : Config G) : Config G where
   a := C.b
   b := C.a
   c := C.c

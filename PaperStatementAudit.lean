@@ -1,4 +1,8 @@
-import GeneralSeeded
+module
+
+public import GeneralSeeded
+
+@[expose] public section
 
 /- Independent statement uses a function on actual integer heap sizes.
    No project recurrence or period predicate appears in its statement. -/

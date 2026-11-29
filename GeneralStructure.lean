@@ -1,5 +1,9 @@
-import GeneralCommutation
-import GeneralSnakeProduct
+module
+
+public import GeneralCommutation
+public import GeneralSnakeProduct
+
+@[expose] public section
 
 namespace MiklosPost.GeneralConnected
 namespace Config
@@ -45,12 +49,12 @@ lemma crossFlags_commute_UV (C : Config G) (hf : C.CrossFlags) : Commute C.U C.V
 lemma crossFlags_commute_UW (C : Config G) (hf : C.CrossFlags) : Commute C.U C.W := by
   apply Equiv.ext
   intro x
-  simpa only [swapAB_U,swapAB_V,swapAB_u,swapAB_v] using
+  simpa only [Equiv.Perm.mul_apply,swapAB_U,swapAB_V,swapAB_u,swapAB_v] using
     C.swapAB.uv_commute_of_flags x (by simpa using hf.uW x) (by simpa using hf.wU x)
 lemma crossFlags_commute_VW (C : Config G) (hf : C.CrossFlags) : Commute C.V C.W := by
   apply Equiv.ext
   intro x
-  simpa only [rotate_rotate_U,rotate_rotate_V,rotate_rotate_u,rotate_rotate_v] using
+  simpa only [Equiv.Perm.mul_apply,rotate_rotate_U,rotate_rotate_V,rotate_rotate_u,rotate_rotate_v] using
     C.rotate.rotate.uv_commute_of_flags x (by simpa using hf.vW x) (by simpa using hf.wV x)
 
 /-- The geometric connectivity theorem and cross flags yield the actual

@@ -1,7 +1,11 @@
-import GeneralLocal
-import QuadraticPeriod
-import Mathlib.Data.ZMod.Basic
-import Mathlib.GroupTheory.OrderOfElement
+module
+
+public import GeneralLocal
+public import QuadraticPeriod
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.GroupTheory.OrderOfElement
+
+@[expose] public section
 
 namespace MiklosPost.GeneralBounds
 
@@ -36,7 +40,7 @@ theorem positive_step_bound {X : Type*} [Finite X] (p s : ℕ)
     calc
       S ≤ ∑ i ∈ Finset.range (orderOf R), s := Finset.sum_le_sum (fun i hi => hbound _)
       _ = orderOf R*s := by simp
-  exact (Nat.le_of_dvd hspos ((ZMod.natCast_zmod_eq_zero_iff_dvd S p).mp hS)).trans hsbound
+  exact (Nat.le_of_dvd hspos ((ZMod.natCast_eq_zero_iff S p).mp hS)).trans hsbound
 
 open GeneralConnected
 

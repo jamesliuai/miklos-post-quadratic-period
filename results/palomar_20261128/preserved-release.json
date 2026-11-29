@@ -1,0 +1,49 @@
+{
+  "commit": "6674abe8cbaf5a80036ffbd2b8667e29df43e802",
+  "tag": {
+    "ref": "refs/tags/v1.0.0",
+    "node_id": "REF_kwDOV_zcR7ByZWZzL3RhZ3MvdjEuMC4w",
+    "url": "https://api.github.com/repos/jamesliuai/miklos-post-quadratic-period/git/refs/tags/v1.0.0",
+    "object": {
+      "sha": "8a01634ad7a6c57c1d3e841f9a2cf6f832363c17",
+      "type": "tag",
+      "url": "https://api.github.com/repos/jamesliuai/miklos-post-quadratic-period/git/tags/8a01634ad7a6c57c1d3e841f9a2cf6f832363c17"
+    }
+  },
+  "release": {
+    "id": 462023444,
+    "tag_name": "v1.0.0",
+    "updated_at": "2026-11-29T02:41:49Z",
+    "body": "Initial public research release by **James Liu**.\n\nThis snapshot contains the complete Lean 4 proof, mathematical notes, research source and data archive, and verification evidence for the Miklós–Post quadratic period conjecture.\n\nExact source commit: `6674abe8cbaf5a80036ffbd2b8667e29df43e802`\n\n- Lean 4.19.0; Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`; all nine dependencies pinned.\n- Fresh local verification passed for 20 proof and statement modules, all four final axiom reports, and three archived cycle certificates. The Lake build passed.\n- Fresh Linux verification and the Lake build also passed in [GitHub Actions](https://github.com/jamesliuai/miklos-post-quadratic-period/actions/runs/46216615294). The attached report matches the published source and tooling hashes.\n- The original 18 proof modules and the copied Comparator statement inputs are unchanged from the archived successful audits.\n- Historical Comparator and Nanoda evidence is preserved with its macOS platform limitations.\n- AI assistance and human contributions are disclosed in `AUTHORSHIP.md`; citation metadata is in `CITATION.cff`.\n- MIT license for original project material.\n\nNo human peer-review, novelty, DOI, arXiv acceptance, or Palomar registration is claimed. Current Palomar intake requires a separately verified migration from this Lean 4.19 snapshot.\n\nThe attached source archive is generated from the exact commit above. Linux verification and GitHub Actions run metadata are also attached. Verify it with `shasum -a 256 -c SHA256SUMS`.\n",
+    "assets": [
+      {
+        "id": 806828072,
+        "name": "github-actions-run.json",
+        "size": 1815,
+        "digest": "sha256:1b1d01b51949864ce3b9f0ab5895ed26c83d388659de2c24df4cdbff7860fef4",
+        "updated_at": "2026-11-29T02:41:48Z"
+      },
+      {
+        "id": 806828067,
+        "name": "lean-verification-linux.json",
+        "size": 40061,
+        "digest": "sha256:cda91134ec200072be855212b756aae007c2343c1bf0e4755e91e16bc1acd40d",
+        "updated_at": "2026-11-29T02:41:48Z"
+      },
+      {
+        "id": 806828074,
+        "name": "miklos-post-quadratic-period-v1.0.0.tar.gz",
+        "size": 3650592,
+        "digest": "sha256:900d1e161e79caa8280491a8a51194724e3d48f6d0c33442cdf8e961c1c66a9f",
+        "updated_at": "2026-11-29T02:41:49Z"
+      },
+      {
+        "id": 806828070,
+        "name": "SHA256SUMS",
+        "size": 294,
+        "digest": "sha256:1f44c443f2730b30b629d7a46494110957c7ffe0fa4a3bd79e7ddd228d5505ba",
+        "updated_at": "2026-11-29T02:41:48Z"
+      }
+    ]
+  }
+}

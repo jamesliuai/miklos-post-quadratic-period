@@ -1,97 +1,141 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-version: "v0.4"
+version: v0.4
 project:
-  name: "A proof of the Miklós–Post quadratic period conjecture"
-  description: >-
-    For all positive ordered moves a < b < c with joint gcd one and every
-    binary seed, the least positive eventual period is strictly less than c^2.
-  authors: ["James Liu"]
-  responsible_maintainers: ["James Liu (jamesliuai)"]
+  name: A proof of the Miklós–Post quadratic period conjecture
+  description: For every three positive subtraction moves a < b < c with gcd(a,b,c) = 1 and every
+    binary seed of length c, the seeded winning-position recurrence has a least positive eventual
+    period strictly less than c squared. The formalization also constructs a recurrence sequence for
+    every seed, so the statement has no realizability restriction. It proves Conjecture 4 of Miklós
+    and Post using finite permutation actions on losing positions.
+  authors:
+  - James Liu
+  responsible_maintainers:
+  - James Liu
   license: MIT
 sources:
-  - title: "Superpolynomial period lengths of the winning positions in the subtraction game"
-    authors: ["István Miklós", "Logan Post"]
-    id: "https://arxiv.org/abs/2312.02426v1"
-    type: article
-    location: "Recurrence (1), Definitions 2–3, and Conjecture 4"
-    relationship: independently-proves
-    note: "Source of the conjecture; not a prior proof of this result. No author endorsement is claimed."
-  - title: "A proof of the Miklós–Post quadratic period conjecture"
-    authors: ["James Liu"]
-    id: "general_proof.md"
-    type: original-proof
-    relationship: formalizes
-    note: "Developed with substantial AI assistance; see AUTHORSHIP.md."
+- title: Superpolynomial period lengths of the winning positions in the subtraction game
+  authors:
+  - István Miklós
+  - Logan Post
+  id: https://arxiv.org/abs/2312.02426v1
+  type: article
+  location: Recurrence (1), Definitions 2–3, and Conjecture 4
+  relationship: background
+  note: Source of recurrence (1), the seed and eventual-period definitions, and Conjecture 4; this
+    paper poses the conjecture rather than proving it. No author endorsement is claimed.
+- title: A proof of the Miklós–Post quadratic period conjecture
+  authors:
+  - James Liu
+  id: https://github.com/jamesliuai/miklos-post-quadratic-period/blob/6674abe8cbaf5a80036ffbd2b8667e29df43e802/general_proof.md
+  type: original-proof
+  relationship: other
+  note: New proof developed in this substantive formalization with substantial OpenAI Codex assistance.
+    The linked v1.0.0 research note records the argument; no independent human derivation, priority
+    certification, or external peer review is claimed.
 classification:
-  arxiv: ["math.CO"]
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 03B35
 status:
-  scope: "Complete proof of the unrestricted, all-seeds Conjecture 4."
+  scope: Complete proof of the unrestricted all-seeds Conjecture 4, retaining joint gcd one and the
+    strict least-positive-eventual-period bound. The stronger additive bound is also formalized. The
+    separate sharpness-family argument and full exact-cover Fourier argument in the research notes
+    are not claimed as formalized. The zero sorry counts refer to the proved development and exclude
+    the two deliberate Challenge specification holes.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: [propext, Classical.choice, Quot.sound]
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
   main_results:
-    - declaration: MiklosPost.conjecture4_proved
-      file: GeneralSeeded.lean
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      literature_dependencies: []
-    - declaration: MiklosPost.published_conjecture4_proved
-      file: GeneralSeeded.lean
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      literature_dependencies: []
-    - declaration: MiklosPostOriginal.quadratic_period
-      file: Solution.lean
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: comparator.json
-      literature_dependencies: []
-    - declaration: MiklosPostOriginal.every_seed_realized
-      file: Solution.lean
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: comparator.json
-      literature_dependencies: []
+  - declaration: MiklosPost.conjecture4_proved
+    file: GeneralSeeded.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: MiklosPost.published_conjecture4_proved
+    file: GeneralSeeded.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: MiklosPostOriginal.quadratic_period
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: MiklosPostOriginal.every_seed_realized
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
 automation:
   methods:
-    - method: agent
-      models: []
-      framework: "OpenAI Codex"
-      tool_setup: "Lean 4.19.0, Mathlib, Python, C++/Z3 searches, and separate AI audits."
-      prompting_notes: >-
-        Human-directed mathematical exploration, proof development,
-        formalization, independent statement review, and publication preparation.
-  notes: >-
-    Substantial AI assistance. Exact model versions for historical runs,
-    comprehensive prompts, wall time, and costs were not preserved in the
-    retained artifacts. See AUTHORSHIP.md for the human and AI roles.
+  - method: agent
+    models: []
+    framework: OpenAI Codex
+    tool_setup: 'Original research: Lean 4.19.0, Mathlib, Python, C++/Z3 searches, and separate AI
+      audits. Palomar migration: Lean 4.35.0-rc2, pinned Mathlib, module porting, official toolchain
+      Comparator, Lean replay, NanoDa and con-ron, and GitHub Actions.'
+    prompting_notes: Human-directed mathematical exploration, proof development, formalization, independent
+      statement review, and publication preparation.
+  notes: Substantial AI assistance in mathematical exploration, proof arguments, Lean code, explanatory
+    prose, audits, and the current Palomar migration. James Liu directed the project and requested
+    verification and publication; manual derivation or line-by-line human review is not asserted.
+    Exact historical model versions, comprehensive prompts, wall time, and costs were not preserved.
+    The migration was performed by an OpenAI Codex agent; a precise model build identifier is not
+    recorded. See AUTHORSHIP.md.
 fidelity:
-  divergences: >-
-    Uses recurrence (1) and negative-heap seeds. Corrects the indexing typo
-    in the paper's displayed state map (3). Requires positive periods and
-    retains the strict bound, all seeds, and joint gcd hypothesis. See the
-    independent statement audit for the correspondence.
+  divergences: No weakening of Conjecture 4. Uses recurrence (1) and seeds at negative heaps -c through
+    -1, with true/false representing 1/0. The original paper equation (3) has a state-indexing typo;
+    the formal statement follows recurrence (1), with the correspondence documented in VERIFYING.md.
+    The first compared theorem expands the least positive eventual-period property on integer heap
+    indices, and the second realizes every seed. No pairwise coprimality, additive-move hypothesis,
+    or seed restriction is added.
 review:
   status: agent-reviewed
-  reviewers: ["Separate AI agents; see archived audit reports"]
-  notes: >-
-    Lean compilation and axiom audits passed. Archived Comparator verification
-    passed Lean and Nanoda replay and two negative controls using compatible
-    official algorithm sources and a custom macOS sandbox adapter. This is not
-    human peer review, novelty certification, or Palomar registration.
+  reviewers:
+  - Separate AI agents; see archived audit reports
+  notes: Historical separate AI audits are preserved in results/ and the immutable v1.0.0 release.
+    Current migration checks and their limits are documented in VERIFYING.md and the GitHub Actions
+    artifacts. Mechanical acceptance is distinct from external human peer review, novelty certification,
+    Palomar editorial review, and registration; none of the latter is claimed.
 alignment:
-  namespace: MiklosPost
+  namespace: MiklosPostOriginal
   statements:
-    - source: "Miklós–Post Conjecture 4"
-      lean: MiklosPost.published_conjecture4_proved
-      module: GeneralSeeded.lean
-      status: proved
-      note: "Original heap indexing; strict least positive eventual-period bound for every seed."
+  - source: Miklós–Post Conjecture 4, recurrence (1), and Definitions 2–3
+    lean: MiklosPostOriginal.quadratic_period
+    module: Solution.lean
+    status: proved
+    note: All recurrence sequences, arbitrary negative-heap seed, joint gcd one, strict bound, and
+      positive leastness.
+  - source: Miklós–Post initial seed convention and recurrence (1)
+    lean: MiklosPostOriginal.every_seed_realized
+    module: Solution.lean
+    status: proved
+    note: Every length-c binary seed has a sequence satisfying the independent recurrence; no gcd
+      assumption is needed for realization.
 limitations:
-  palomar_submission_ready: false
-  notes: >-
-    Lean 4.19.0 sources use the older module format. Current Palomar requires
-    a supported toolchain and module headers throughout the repository.
-    Migration and a current Comparator rerun remain necessary. The historical
-    Comparator setup is not installed by the standard setup script.
-acknowledgements: "Lean, Mathlib, Comparator, lean4export, lean4checker, and Nanoda maintainers."
+  notes: No external human peer review or exhaustive literature/priority search is recorded. Exact
+    historical AI model identifiers and complete prompt/cost logs are unavailable. Archived verification
+    reports describe the original Lean 4.19 snapshot and must not be treated as results for the migrated
+    sources. Palomar editorial review, authorization declaration, authentication, and final registration
+    remain separate steps.
+acknowledgements: Lean, Mathlib, Comparator, leanexport, leanchecker, NanoDa, con-ron, and Palomar
+  starter/verifier maintainers.
+related_formalizations: []

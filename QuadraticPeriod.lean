@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Find
-import Mathlib.Data.Nat.GCD.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Nat.Find
+public import Mathlib.Data.Nat.GCD.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 Exact formalization of Miklós--Post Conjecture 4.

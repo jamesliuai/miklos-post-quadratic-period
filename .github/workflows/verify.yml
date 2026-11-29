@@ -11,21 +11,91 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - name: Check out the exact revision
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check every submitted Lean source before installing tools
+        run: python3 scripts/check-lean-sources.py
       - name: Install pinned Lean and dependencies
         run: sh scripts/setup_lean.sh
       - name: Check proof, statements, axioms, and certificates
         run: python3 scripts/verify_all.py
       - name: Build the Lake project
         run: sh scripts/lean.sh build
+      - name: Install the official Comparator sandbox
+        run: |
+          sudo apt-get update -qq >/dev/null
+          sudo apt-get install -y -qq bubblewrap >/dev/null
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Run official Comparator with Lean, NanoDa, and con-ron replay
+        shell: bash
+        run: |
+          export ELAN_HOME="$PWD/.tools/elan"
+          export PATH="$ELAN_HOME/bin:$PATH"
+          set -o pipefail
+          bash scripts/verify-comparator.sh 2>&1 | tee results/local-comparator.log
       - name: Preserve the verification report
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: lean-verification-${{ github.sha }}
-          path: results/local-verification.json
+          path: |
+            results/local-verification.json
+            results/local-comparator.log
+          if-no-files-found: warn
+          retention-days: 90
+
+  metadata:
+    name: Palomar metadata and source requirements
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: PalomarRegistry/PalomarSubmission
+          ref: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+          path: .tools/palomar-submission
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: mathlib-initiative/formalization.yaml
+          ref: 99c678e569c7c4c0772db297c5ddd5e4c9b6322e
+          path: .tools/formalization-schema
+          persist-credentials: false
+      - name: Install validation libraries
+        run: python3 -m pip install PyYAML==6.0.3 jsonschema==4.26.0
+      - name: Validate metadata, source requirements, and published statements
+        run: >-
+          python3 scripts/check_submission.py
+          --pipeline .tools/palomar-submission
+          --schema .tools/formalization-schema/schema/v0.4.schema.json
+      - uses: ruby/setup-ruby@95ef2b042f9d7a56d8268cba8559e2842e2ad01b
+        with:
+          ruby-version: "3.3.12"
+          bundler-cache: true
+          working-directory: .tools/palomar-submission
+      - name: Verify MIT license detection
+        env:
+          BUNDLE_GEMFILE: ${{ github.workspace }}/.tools/palomar-submission/Gemfile
+        run: |
+          bundle exec licensee detect LICENSE --json --no-packages --no-readme > results/local-license.json
+          python3 - <<'PY'
+          import json
+          report = json.load(open('results/local-license.json'))
+          assert [item['spdx_id'] for item in report['licenses']] == ['MIT'], report
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: palomar-metadata-${{ github.sha }}
+          path: |
+            results/local-submission-check.json
+            results/local-license.json
           if-no-files-found: warn
           retention-days: 90

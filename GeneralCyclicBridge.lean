@@ -1,6 +1,10 @@
-import SeedBridge
-import GeneralConnected
-import Mathlib.Data.ZMod.Basic
+module
+
+public import SeedBridge
+public import GeneralConnected
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 namespace MiklosPost.GeneralCyclicBridge
 
@@ -131,7 +135,7 @@ theorem cyclic_permutation_rigid (A : Moves) (p : ℕ) (hp : 0<p)
   apply Equiv.ext
   intro x
   apply Subtype.ext
-  simpa only [hδ,add_zero] using hP x
+  simpa only [hδ, add_zero, Equiv.Perm.one_apply] using hP x
 
 #print axioms cyclicConfig
 #print axioms cyclicConfig_generation

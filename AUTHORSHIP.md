@@ -55,3 +55,15 @@ acceptance, or approval by the original conjecture's authors. The publication
 date identifies this repository release; it is not a reconstruction of the
 first discovery time. See [PUBLICATION.md](PUBLICATION.md) for the exact
 snapshot and remaining publication steps.
+
+## Palomar migration
+
+At James Liu's request, an OpenAI Codex agent performed the migration from the
+published Lean 4.19 development to Lean 4.35.0-rc2, updated module visibility
+and library APIs, maintained the original theorem signatures, corrected the
+metadata, and prepared automated verification and submission materials.
+The migration's changes and mechanical evidence are recorded in Git and CI.
+This work does not add an independent human mathematical review. The precise
+model build identifier, token cost, and complete interaction transcript are
+not included in the repository. Historical AI provenance remains as stated
+above; no missing historical information has been inferred.

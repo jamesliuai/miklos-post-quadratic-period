@@ -1,5 +1,9 @@
-import GeneralLocal
-import GeneralFinite
+module
+
+public import GeneralLocal
+public import GeneralFinite
+
+@[expose] public section
 
 namespace MiklosPost.GeneralConnected
 
@@ -175,7 +179,6 @@ theorem uv_flags_of_not_period (C : Config G)
   cases h₁ : C.u x <;> cases h₂ : C.v x <;>
     cases h₃ : C.u (C.V x) <;> cases h₄ : C.v (C.U x) <;>
     simp_all [GeneralFinite.bit]
-  exact Bool.noConfusion (hn'.symm.trans h₄)
 
 #print axioms badUV_period
 #print axioms uv_flags_of_not_period

@@ -1,5 +1,9 @@
-import AdditiveConnected
-import AdditiveAlgebra
+module
+
+public import AdditiveConnected
+public import AdditiveAlgebra
+
+@[expose] public section
 
 namespace MiklosPost.Additive
 namespace Config
@@ -179,7 +183,7 @@ theorem exists_bounded_translation (C : Config) (a b : ℤ)
     have h := hglobal ((C.T^α) z)
     dsimp [α] at h
     rw [zpow_neg] at h
-    simpa only [β, α, zpow_neg, Equiv.Perm.apply_inv_self] using h.symm
+    simpa only [β, α, zpow_neg, Equiv.Perm.inv_def, Equiv.apply_symm_apply] using h.symm
   have hSx : ∀ z, ((C.S^β) z).val.1 = z.val.1 + 2*β := by
     intro z
     obtain ⟨d,_,_,hh⟩ := C.S_zpow_data β z

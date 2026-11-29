@@ -1,4 +1,8 @@
-import PaperStatementAudit
+module
+
+public import PaperStatementAudit
+
+@[expose] public section
 
 namespace MiklosPostOriginal
 

@@ -1,0 +1,118 @@
+BEST A=143,196,335 p=478 ratio=0.0042593 run=0
+PROGRESS run=0 triples=1 pool=0 cut=0 steps=8669
+BEST A=11,45,84 p=56 ratio=0.00793651 run=6
+BEST A=79,113,141 p=254 ratio=0.012776 run=10
+BEST A=47,66,98 p=145 ratio=0.0150979 run=13
+BEST A=23,39,47 p=70 ratio=0.0316885 run=29
+BEST A=8,24,45 p=69 ratio=0.0340741 run=39
+BEST A=16,31,48 p=79 ratio=0.0342882 run=65
+BEST A=5,8,35 p=43 ratio=0.035102 run=81
+BEST A=12,36,43 p=79 ratio=0.0427258 run=141
+BEST A=2,21,35 p=56 ratio=0.0457143 run=208
+BEST A=5,7,26 p=33 ratio=0.0488166 run=743
+BEST A=23,34,38 p=72 ratio=0.0498615 run=843
+BEST A=21,29,31 p=52 ratio=0.0541103 run=2811
+BEST A=19,22,26 p=45 ratio=0.066568 run=3522
+PROGRESS run=10000 triples=9584 pool=0 cut=0 steps=113107387
+PROGRESS run=20000 triples=18314 pool=0 cut=0 steps=225472748
+BEST A=10,22,27 p=49 ratio=0.0672154 run=20945
+BEST A=4,26,27 p=53 ratio=0.0727023 run=24360
+PROGRESS run=30000 triples=26462 pool=0 cut=0 steps=338872307
+PROGRESS run=40000 triples=33930 pool=0 cut=0 steps=452856599
+PROGRESS run=50000 triples=40908 pool=0 cut=0 steps=565703675
+PROGRESS run=60000 triples=47415 pool=0 cut=0 steps=677218402
+PROGRESS run=70000 triples=53568 pool=0 cut=0 steps=789287172
+PROGRESS run=80000 triples=59390 pool=0 cut=0 steps=901487163
+PROGRESS run=90000 triples=64792 pool=0 cut=0 steps=1013529334
+PROGRESS run=100000 triples=70066 pool=0 cut=0 steps=1123983085
+PROGRESS run=110000 triples=75036 pool=0 cut=0 steps=1236273469
+PROGRESS run=120000 triples=79773 pool=0 cut=0 steps=1348276539
+PROGRESS run=130000 triples=84323 pool=0 cut=0 steps=1460754742
+PROGRESS run=140000 triples=88839 pool=0 cut=0 steps=1573805721
+PROGRESS run=150000 triples=93146 pool=0 cut=0 steps=1685614644
+PROGRESS run=160000 triples=97298 pool=0 cut=0 steps=1796824142
+PROGRESS run=170000 triples=101347 pool=0 cut=0 steps=1910303425
+PROGRESS run=180000 triples=105307 pool=0 cut=0 steps=2021637045
+BEST A=4,25,26 p=51 ratio=0.0754438 run=188534
+PROGRESS run=190000 triples=109195 pool=0 cut=0 steps=2133698987
+PROGRESS run=200000 triples=113043 pool=0 cut=0 steps=2246061445
+PROGRESS run=210000 triples=116876 pool=0 cut=0 steps=2357070538
+PROGRESS run=220000 triples=120629 pool=0 cut=0 steps=2469981772
+PROGRESS run=230000 triples=124238 pool=0 cut=0 steps=2582936261
+PROGRESS run=240000 triples=127922 pool=0 cut=0 steps=2696814116
+PROGRESS run=250000 triples=131550 pool=0 cut=0 steps=2808019733
+PROGRESS run=260000 triples=135188 pool=0 cut=0 steps=2920991765
+PROGRESS run=270000 triples=138689 pool=0 cut=0 steps=3032527102
+PROGRESS run=280000 triples=142164 pool=0 cut=0 steps=3144650115
+PROGRESS run=290000 triples=145636 pool=0 cut=0 steps=3255417182
+PROGRESS run=300000 triples=149082 pool=0 cut=0 steps=3366459380
+PROGRESS run=310000 triples=152599 pool=0 cut=0 steps=3477815342
+PROGRESS run=320000 triples=156087 pool=0 cut=0 steps=3589151849
+PROGRESS run=330000 triples=159546 pool=0 cut=0 steps=3701613132
+PROGRESS run=340000 triples=162913 pool=0 cut=0 steps=3814393040
+PROGRESS run=350000 triples=166245 pool=0 cut=0 steps=3927584992
+PROGRESS run=360000 triples=169570 pool=0 cut=0 steps=4040605035
+PROGRESS run=370000 triples=172900 pool=0 cut=0 steps=4153395462
+PROGRESS run=380000 triples=176271 pool=0 cut=0 steps=4267339001
+PROGRESS run=390000 triples=179578 pool=0 cut=0 steps=4381129479
+PROGRESS run=400000 triples=182816 pool=0 cut=0 steps=4493890738
+PROGRESS run=410000 triples=186080 pool=0 cut=0 steps=4605268601
+PROGRESS run=420000 triples=189357 pool=0 cut=0 steps=4718819330
+PROGRESS run=430000 triples=192599 pool=0 cut=0 steps=4831365810
+PROGRESS run=440000 triples=195849 pool=0 cut=0 steps=4943661079
+PROGRESS run=450000 triples=199161 pool=0 cut=0 steps=5055461578
+PROGRESS run=460000 triples=202393 pool=0 cut=0 steps=5168359611
+PROGRESS run=470000 triples=205656 pool=0 cut=0 steps=5280801453
+PROGRESS run=480000 triples=208926 pool=0 cut=0 steps=5390939130
+PROGRESS run=490000 triples=212174 pool=0 cut=0 steps=5503977296
+PROGRESS run=500000 triples=215335 pool=0 cut=0 steps=5617727599
+PROGRESS run=510000 triples=218509 pool=0 cut=0 steps=5732788397
+PROGRESS run=520000 triples=221683 pool=0 cut=0 steps=5844068771
+PROGRESS run=530000 triples=224895 pool=0 cut=0 steps=5955546714
+PROGRESS run=540000 triples=228069 pool=0 cut=0 steps=6066960691
+PROGRESS run=550000 triples=231191 pool=0 cut=0 steps=6179724736
+PROGRESS run=560000 triples=234373 pool=0 cut=0 steps=6292484191
+PROGRESS run=570000 triples=237521 pool=0 cut=0 steps=6405099916
+PROGRESS run=580000 triples=240657 pool=0 cut=0 steps=6517638439
+PROGRESS run=590000 triples=243842 pool=0 cut=0 steps=6628903923
+PROGRESS run=600000 triples=247023 pool=0 cut=0 steps=6740373108
+PROGRESS run=610000 triples=250200 pool=0 cut=0 steps=6853991179
+PROGRESS run=620000 triples=253319 pool=0 cut=0 steps=6965649349
+PROGRESS run=630000 triples=256490 pool=0 cut=0 steps=7078506481
+PROGRESS run=640000 triples=259596 pool=0 cut=0 steps=7191542793
+PROGRESS run=650000 triples=262711 pool=0 cut=0 steps=7302667208
+PROGRESS run=660000 triples=265821 pool=0 cut=0 steps=7414245250
+PROGRESS run=670000 triples=268931 pool=0 cut=0 steps=7526199027
+PROGRESS run=680000 triples=271950 pool=0 cut=0 steps=7638737482
+PROGRESS run=690000 triples=275063 pool=0 cut=0 steps=7751207975
+PROGRESS run=700000 triples=278182 pool=0 cut=0 steps=7864809853
+PROGRESS run=710000 triples=281325 pool=0 cut=0 steps=7975687390
+PROGRESS run=720000 triples=284387 pool=0 cut=0 steps=8087528055
+PROGRESS run=730000 triples=287438 pool=0 cut=0 steps=8199911853
+PROGRESS run=740000 triples=290520 pool=0 cut=0 steps=8312128000
+PROGRESS run=750000 triples=293550 pool=0 cut=0 steps=8422880723
+PROGRESS run=760000 triples=296533 pool=0 cut=0 steps=8535569622
+PROGRESS run=770000 triples=299580 pool=0 cut=0 steps=8647994066
+PROGRESS run=780000 triples=302722 pool=0 cut=0 steps=8760206743
+PROGRESS run=790000 triples=305715 pool=0 cut=0 steps=8872635839
+PROGRESS run=800000 triples=308726 pool=0 cut=0 steps=8985792546
+PROGRESS run=810000 triples=311727 pool=0 cut=0 steps=9099221230
+PROGRESS run=820000 triples=314779 pool=0 cut=0 steps=9212584080
+PROGRESS run=830000 triples=317722 pool=0 cut=0 steps=9323815207
+PROGRESS run=840000 triples=320681 pool=0 cut=0 steps=9435644088
+PROGRESS run=850000 triples=323688 pool=0 cut=0 steps=9548595883
+PROGRESS run=860000 triples=326662 pool=0 cut=0 steps=9662652358
+PROGRESS run=870000 triples=329624 pool=0 cut=0 steps=9775469531
+PROGRESS run=880000 triples=332570 pool=0 cut=0 steps=9888249328
+PROGRESS run=890000 triples=335661 pool=0 cut=0 steps=9997907073
+PROGRESS run=900000 triples=338547 pool=0 cut=0 steps=10108667053
+PROGRESS run=910000 triples=341518 pool=0 cut=0 steps=10219272824
+PROGRESS run=920000 triples=344509 pool=0 cut=0 steps=10330347358
+PROGRESS run=930000 triples=347420 pool=0 cut=0 steps=10442702978
+PROGRESS run=940000 triples=350341 pool=0 cut=0 steps=10555492338
+PROGRESS run=950000 triples=353243 pool=0 cut=0 steps=10667936927
+PROGRESS run=960000 triples=356173 pool=0 cut=0 steps=10780810703
+PROGRESS run=970000 triples=358986 pool=0 cut=0 steps=10894428491
+PROGRESS run=980000 triples=361845 pool=0 cut=0 steps=11007285316
+PROGRESS run=990000 triples=364670 pool=0 cut=0 steps=11118797097
+DONE runs=1000000 triples=367570 pool=0 cut=0 steps=11230413670

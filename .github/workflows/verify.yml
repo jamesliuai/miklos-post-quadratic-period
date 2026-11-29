@@ -1,0 +1,31 @@
+name: Verify Lean proof
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Check out the exact revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install pinned Lean and dependencies
+        run: sh scripts/setup_lean.sh
+      - name: Check proof, statements, axioms, and certificates
+        run: python3 scripts/verify_all.py
+      - name: Build the Lake project
+        run: sh scripts/lean.sh build
+      - name: Preserve the verification report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: lean-verification-${{ github.sha }}
+          path: results/local-verification.json
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,64 @@
+{
+  "auditor": "sat_search subagent",
+  "timestamp_utc": "2026-11-29T00:20:14.622992+00:00",
+  "independent_read_only_compile": {
+    "command": "sh scripts/lean.sh env lean GeneralSeeded.lean",
+    "exit_code": 0,
+    "stdout": "'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "theorem_scope_review": {
+    "original_hypotheses": "Positive a<b<c, gcd(gcd(a,b),c)=1; arbitrary Fin c -> Bool seed; no pairwise coprimality assumption.",
+    "conclusion": "Exists a least positive eventual period strictly below c^2; paper heap indexing equivalent by finite prefix removal.",
+    "kernel_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "product_cardinality_audit": "Mixed relations first fix every point by commutation and actual transitivity; each pure factor preserves all three step labels, hence has constant displacement, hence is identity by least-period rigidity. Rectangular stabilizer gives bijective finite residue representative orbit map.",
+    "integration_audit": "CrossFlags are proved by the global short-period alternative; three positive pair sums are nonzero modulo p under p>=c^2. All explicit generic assumptions are supplied, including nonempty zero type and exact tail rigidity.",
+    "numeric_audit": "Nonadditive U order >=2; positive V/W winding bounds and independence 2|Z|<=p yield 4p<4c^2. Additive case is dispatched to the separately proved additive theorem.",
+    "finding": "No missing, strengthened, or vacuous premise identified in the reviewed integration."
+  },
+  "short_lifted_commutation_counterexample": {
+    "moves": [
+      1,
+      3,
+      8
+    ],
+    "primitive_period": 11,
+    "winning_word": "01011110101",
+    "losing_residues": [
+      0,
+      2,
+      7,
+      9
+    ],
+    "noncommuting_integer_lifts": [
+      {
+        "zero": 0,
+        "U_after_V": 13,
+        "V_after_U": 2
+      },
+      {
+        "zero": 7,
+        "U_after_V": 9,
+        "V_after_U": 20
+      }
+    ],
+    "quotient_UV_commutes": true,
+    "third_snake_global_step": 11,
+    "original_conjecture_counterexample": false,
+    "purpose": "Confirms unconditional lifted commutation is false; final proof correctly uses absence of a nonzero pair-sum period."
+  },
+  "sha256": {
+    "QuadraticPeriod.lean": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+    "SeedBridge.lean": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+    "GeneralSnakeProduct.lean": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+    "GeneralStructure.lean": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+    "GeneralSeeded.lean": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+    "GeneralCyclicBridge.lean": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+    "GeneralCommutation.lean": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+    "GeneralBounds.lean": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428"
+  }
+}

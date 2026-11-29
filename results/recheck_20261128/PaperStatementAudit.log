@@ -1,0 +1,17 @@
+PaperStatementAudit.original_integer_recurrence (a b c : ℕ) (ha : 0 < a) (hab : a < b) (hbc : b < c)
+  (hg : (a.gcd b).gcd c = 1) (w : ℤ → Bool)
+  (rule : ∀ (n : ℤ), 0 ≤ n → (w n = false ↔ w (n - ↑a) = true ∧ w (n - ↑b) = true ∧ w (n - ↑c) = true)) :
+  ∃ p,
+    0 < p ∧
+      p < c ^ 2 ∧
+        (∃ N, ∀ (n : ℕ), N ≤ n → w (↑n + ↑p) = w ↑n) ∧
+          ∀ (q : ℕ), 0 < q → (∃ N, ∀ (n : ℕ), N ≤ n → w (↑n + ↑q) = w ↑n) → p ≤ q
+PaperStatementAudit.every_seed_has_original_recurrence (a b c : ℕ) (ha : 0 < a) (hab : a < b) (hbc : b < c)
+  (S : Fin c → Bool) :
+  ∃ w,
+    (∀ (i : Fin c), w (↑↑i - ↑c) = S i) ∧
+      ∀ (n : ℤ), 0 ≤ n → (w n = false ↔ w (n - ↑a) = true ∧ w (n - ↑b) = true ∧ w (n - ↑c) = true)
+'PaperStatementAudit.original_integer_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperStatementAudit.every_seed_has_original_recurrence' depends on axioms: [propext, Quot.sound]
+'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]

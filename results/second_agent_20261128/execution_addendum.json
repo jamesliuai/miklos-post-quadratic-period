@@ -1,0 +1,78 @@
+{
+  "verdict": "PASS",
+  "scope": "Configured Comparator mathematical checking run; not stock Linux Landrun sandbox certification",
+  "reviewed_at_utc": "2026-11-29T01:14:01.170520+00:00",
+  "positive_exit_code": 0,
+  "acceptance_markers": {
+    "Nanoda kernel accepts the solution": true,
+    "Lean default kernel accepts the solution": true,
+    "Your solution is okay!": true
+  },
+  "configuration": {
+    "challenge_module": "Challenge",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "MiklosPostOriginal.quadratic_period",
+      "MiklosPostOriginal.every_seed_realized"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "controls": {
+    "mismatch_control": {
+      "exit_code": 1,
+      "expected_message_present": true,
+      "compile_success": true,
+      "sources_unchanged": true
+    },
+    "axiom_control": {
+      "exit_code": 1,
+      "expected_message_present": true,
+      "compile_success": true,
+      "sources_unchanged": true
+    }
+  },
+  "proof_copy_matches_independent_audit": true,
+  "positive_run_hashed_inputs_unchanged": true,
+  "current_binary_hashes": {
+    "comparator": "0b5c9e43266d89d4f84669b9180ec6363104f8d4d7161625f61bdd1886b8b547",
+    "nanoda": "59cc7aa3d824602604f840813d2504348ee39ddb3318e9083a5ac2069743d228"
+  },
+  "material_proof_checking_bypass_found": false,
+  "linux_sandbox_equivalence_established": false,
+  "sandbox_limitations": [
+    "Custom macOS sandbox-exec adapter replaces Linux Landrun.",
+    "Broad process* and mach-lookup permissions; execute-path allowlists are not reproduced.",
+    "Direct protected-write and loopback-bind controls do not certify arbitrary IPC-mediated escape resistance."
+  ],
+  "independent_new_build_or_execution": false,
+  "evidence_sha256": {
+    "results/comparator_20261128/config.json": "c8370c22a31c201658baaf53eb8a989abd0db18619282bc1f53e5c2ad8de5394",
+    "results/comparator_20261128/config.log": "2bbb8b110d44bf7295de4cbbc77129818a18b4114c225dafbfee25896ee6c725",
+    "results/comparator_20261128/config_result.json": "94343cb7f4452021b7cbbcfef650feccbf1de55b6ae780e7e97d268468fd3a6c",
+    "results/comparator_20261128/tooling.json": "4201ef57399f47f27ea65c4b20a1595388377472aa9e0e180f6fb042d2351092",
+    "results/comparator_20261128/native_link.json": "e4d62e11b6ab0c988520071e9a6f5585030af38dc0fa37db1d739574682ed4ec",
+    "results/comparator_20261128/bin/landrun": "1097176eff8e5103178016d3a477a55bdb99c4f0833dd02532d331872269d8fc",
+    "results/comparator_20261128/bin/lean4export": "0d00d43403c15b2e3e5f52afd02842b10579d70d14ef6bcbf957b3f58ba2b08c",
+    "results/comparator_20261128/sandbox_controls.json": "b443a661524f88008222c5b5c9ad4caa96c0eb3042173b8b375742f784d00405",
+    "results/comparator_20261128/mismatch_control.log": "f4ed8083613e9654446db1673330776d633394d279ee7a4f34505f7271c8deb3",
+    "results/comparator_20261128/mismatch_control_result.json": "58ef9bb410d72916b9f2892a0d298a7dcf3c3fa82ee9244ff80c69520c1f8ff8",
+    "results/comparator_20261128/axiom_control.log": "9f6627d8f8730a6111fd387299b69df9effa0a227fa4e5ac6b05b7bf0bd27191",
+    "results/comparator_20261128/axiom_control_result.json": "e78b575ddb28a9095b34daae50e97b4fdc8e85f19d07bc57946ca9935cdf4fbc"
+  },
+  "reviewed_source_sha256": {
+    ".tools/comparator/Main.lean": "ec44778a2de7fb0936c6e73454424b33c992ee72d5b1a8386ff368388dbc893e",
+    ".tools/comparator/Comparator/Compare.lean": "ac20557b7fd679e4c3244606788aed1fd0cec1cabe0878d5ff94ab6789e49271",
+    ".tools/comparator/Comparator/Axioms.lean": "863c5e1329811be0427880e08c171de733343491c5a3619b5dbf2e12b34c6125",
+    ".tools/comparator/Comparator/Util.lean": "693d845330dd7122565aeb19314a3e3de4b49f9a8a7ac6e1fadbc9ab374b9f88",
+    ".tools/lean4export/Main.lean": "bd8e350903f1382b25fe767f9086dd9882000f01085f7046ea06545e7848842a",
+    ".tools/lean4checker/Lean4Checker/Replay.lean": "0c17b9b3f3bd225167b5c04abe820ca9231eaee33eba4ae163aec9cc67cfdd63",
+    ".tools/nanoda/src/main.rs": "245ceaef34e8925cacaa3c5b99ce096a8c744710ce1f9184423e5a0333e8b35a",
+    ".tools/nanoda/src/tc.rs": "1c74274ec2d979796f2dfa73e93d63db54cbb4ac388d283fda28e472dcd96781",
+    ".tools/nanoda/src/parser.rs": "d84b01b2a3ac5b5598e63e5b06d31d6fed3ca18859086eee97fd3e07b6fd6748"
+  }
+}

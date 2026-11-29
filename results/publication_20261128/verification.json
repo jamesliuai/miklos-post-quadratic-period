@@ -1,0 +1,752 @@
+{
+  "verification_status": "passed",
+  "started_at_utc": "2026-11-29T02:31:47.754889+00:00",
+  "module_order": [
+    "QuadraticPeriod",
+    "ExactCover",
+    "SeedBridge",
+    "AdditiveLocal",
+    "AdditiveConnected",
+    "AdditiveAlgebra",
+    "AdditivePeriod",
+    "AdditiveLift",
+    "AdditiveSeeded",
+    "GeneralConnected",
+    "GeneralFinite",
+    "GeneralLocal",
+    "GeneralCyclicBridge",
+    "GeneralCommutation",
+    "GeneralSnakeProduct",
+    "GeneralBounds",
+    "GeneralStructure",
+    "GeneralSeeded",
+    "PaperStatementAudit",
+    "Solution"
+  ],
+  "final_audit_source": "import Solution\nexample : MiklosPost.Conjecture4 := MiklosPost.conjecture4_proved\nexample : MiklosPost.PublishedConjecture4 := MiklosPost.published_conjecture4_proved\n#print axioms MiklosPost.conjecture4_proved\n#print axioms MiklosPost.published_conjecture4_proved\n#print axioms MiklosPostOriginal.quadratic_period\n#print axioms MiklosPostOriginal.every_seed_realized\n",
+  "dependencies": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "tooling_sha256": {
+    "lakefile.lean": "e63329b43347f54c625b86ea9e87e08ce04afebc40c4f074479cb2378c489428",
+    "lake-manifest.json": "89a8c11579dd1b51e2de01d2c551f686d528b42995955695bfd823a1db7a57b8",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "scripts/verify_all.py": "4abfdab619f8b86f20f565f71aa80f7a972c47526fd9ecff1b0a2feb09672172",
+    "scripts/lean.sh": "ef716f7d9c7c2f8b7c01f1fa073710650bf7a1583c33eaf9ff190871823c49e2",
+    "scripts/setup_lean.sh": "8989133878f6403af6fda872716ba3c7e437ad7c4d9fbaff70163b59305cfb1c"
+  },
+  "QuadraticPeriod.lean": {
+    "sha256": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.play_valid' depends on axioms: [propext, Quot.sound]\n'MiklosPost.valid_eq_play' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_iff_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.refute_of_periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.cyclic_valid' depends on axioms: [propext, Quot.sound]\n'MiklosPost.refute_of_cyclic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.conjecture4_iff_published' depends on axioms: [propext, Quot.sound]\n'MiklosPost.losing_cnf' does not depend on any axioms\n'MiklosPost.winning_to_losing' does not depend on any axioms\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.3563293749757577,
+    "olean_sha256": "178a7d97c7dfc2d1817f9828af4a3ba3a67c94315ab871c541872371abecc23a"
+  },
+  "ExactCover.lean": {
+    "sha256": "8df9025d06baed21c0a0d34cca6b5b4a854b0e7bbc3800c8d0667335276196ab",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.ExactCover.unit_sum_four_antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.ExactCover.four_mul_lt_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.ExactCover.twice_product_lt_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.217257000011159,
+    "olean_sha256": "7e8ef83bcd3988493664c9498a6b811583903ae9d4fb9d1c66c9acfeb2d13980"
+  },
+  "SeedBridge.lean": {
+    "sha256": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.valid_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.play_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.eventual_to_cyclic' depends on axioms: [propext, Quot.sound]\n'MiklosPost.cyclic_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.integer_period_to_eventual' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_iff_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.4570143749879207,
+    "olean_sha256": "dceb3ce4756f00cfe5dfe5642a65f427cbc63dfd488503e0a3705e377e8ea699"
+  },
+  "AdditiveLocal.lean": {
+    "sha256": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+    "source_scan": "passed",
+    "compiler_output": "AdditiveLocal.lean:219:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nAdditiveLocal.lean:224:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.Additive.Config.S_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.T_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.forbidden_forward' depends on axioms: [propext]\n'MiklosPost.Additive.Config.snake_right_iff' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.Config.S_T_commute' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.4783710409828927,
+    "olean_sha256": "7fa8f67c464f0a922494cc7f99c9e00594e2d21136054f54faaaa4662e0cbeb5"
+  },
+  "AdditiveConnected.lean": {
+    "sha256": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.Additive.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.snake_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 1.8629231250088196,
+    "olean_sha256": "7d1ed181d11a529d8703f7620c2ac06efab91c9b7a424bee2afd560c344e4740"
+  },
+  "AdditiveAlgebra.lean": {
+    "sha256": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+    "source_scan": "passed",
+    "compiler_output": "AdditiveAlgebra.lean:57:44: warning: unused variable `hn`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nAdditiveAlgebra.lean:71:5: warning: unused variable `h\u03b2`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'MiklosPost.AdditiveAlgebra.commuting_map_eq_action' does not depend on any axioms\n'MiklosPost.AdditiveAlgebra.commuting_map_is_action' does not depend on any axioms\n'MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.deck_count_identity' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.projected_translation_identity' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.additive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period' depends on axioms: [propext, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 4.167986374988686,
+    "olean_sha256": "2ecbe3f202ebd43046aa5870f04ffc52756611770099a55a33c245c47e509807"
+  },
+  "AdditivePeriod.lean": {
+    "sha256": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+    "source_scan": "passed",
+    "compiler_output": "AdditivePeriod.lean:53:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nAdditivePeriod.lean:69:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nAdditivePeriod.lean:82:5: warning: unused variable `hk\u2081`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'MiklosPost.Additive.Config.exists_bounded_translation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.exists_short_translation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 5.657292457995936,
+    "olean_sha256": "adfcf846d7d9e088562a57ccd5a4f39e85b7e7fc1c73a0e8cf9f7249b035d384"
+  },
+  "AdditiveLift.lean": {
+    "sha256": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.Additive.liftConfig' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.integer_additive_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.liftConfig_deck' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.additive_gcd_iff' depends on axioms: [propext]\n'MiklosPost.Additive.nat_coprime_projection_surjective' depends on axioms: [propext, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.0225167089956813,
+    "olean_sha256": "5af5e547801537f2e2ae5422b0f7bfbc9e7d0e7d020a5aa62190cbe3d4521268"
+  },
+  "AdditiveSeeded.lean": {
+    "sha256": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.additive_seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.additive_published_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.068255708029028,
+    "olean_sha256": "00bdabf12514ebe564e5821911f42a93d6dead85746a76cb8ded1cc9f93730f6"
+  },
+  "GeneralConnected.lean": {
+    "sha256": "0be49c2a8e113b4ba2a1b39b53593cd5a35f3cf5e51adecd531bdd99a8b4015e",
+    "source_scan": "passed",
+    "compiler_output": "Try this: abel_nf\nGeneralConnected.lean:115:43: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:115:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:115:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nTry this: abel_nf\nTry this: abel_nf\nTry this: abel_nf\nGeneralConnected.lean:226:29: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:236:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:238:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:239:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:226:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:226:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:236:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:236:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:238:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:238:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:239:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:239:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:242:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:242:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nTry this: abel_nf\nGeneralConnected.lean:256:29: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:265:31: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralConnected.lean:256:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:256:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:265:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:265:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:275:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:275:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:307:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:307:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:311:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralConnected.lean:311:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.GeneralConnected.Config.extension_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.nat_gcd_three_projection_surjective' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralConnected.zmod_generation' depends on axioms: [propext, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 3.088097583997296,
+    "olean_sha256": "366c7410dfb143cedbf722c36ebec3e4a022e876d66ac4c381e1a72f3047b127"
+  },
+  "GeneralFinite.lean": {
+    "sha256": "e5386cb087eb3768aa3de3605abbc28af1763a6578368eecec63912685f623f9",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.GeneralFinite.pair_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralFinite.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralFinite.uniform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 1.815962542023044,
+    "olean_sha256": "cfe03498147a6640ac547446f3561f4db0e0e83d576c6527d5e3a97929d4baf9"
+  },
+  "GeneralLocal.lean": {
+    "sha256": "618d01a3176688cc6899c1775f4ff32c32fdee35c03956d78ad948a05d02791c",
+    "source_scan": "passed",
+    "compiler_output": "Try this: abel_nf\nTry this: abel_nf\nTry this: abel_nf\nGeneralLocal.lean:124:64: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralLocal.lean:126:62: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralLocal.lean:127:62: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nGeneralLocal.lean:124:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:124:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:124:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:126:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:126:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:126:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:127:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:127:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:127:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:416:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:420:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:427:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:437:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:442:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:453:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:469:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nGeneralLocal.lean:487:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.GeneralConnected.Config.no_both_back' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.badUV_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.badUV_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 3.1019992499786895,
+    "olean_sha256": "7721bf5e53faa01f8b787ab65d6739fa61661e4c7e5aec8d4dda6c723606a8af"
+  },
+  "GeneralCyclicBridge.lean": {
+    "sha256": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.GeneralCyclicBridge.cyclicConfig' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.cyclicConfig_generation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.word_translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.translation_period_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 1.9649101250106469,
+    "olean_sha256": "2da71cc08726e3b39549dadb678b64ec130cda17adb5a8f5e96cb1a8e0f0888b"
+  },
+  "GeneralCommutation.lean": {
+    "sha256": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+    "source_scan": "passed",
+    "compiler_output": "GeneralCommutation.lean:16:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.zeroLabel_at':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'MiklosPost.GeneralConnected.Config.snake_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.uniform_global' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.all_w_period' depends on axioms: [propext, Classical.choice, Quot.sound]\nGeneralCommutation.lean:117:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapBC':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nGeneralCommutation.lean:128:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapAB':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nGeneralCommutation.lean:139:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_rotate':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'MiklosPost.GeneralConnected.Config.badUV_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.uv_flags_of_not_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.all_flags_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.9410650829959195,
+    "olean_sha256": "0c36f8d31ffc11a3e33dfbf2419445139dc5870f0d8ba03c1d8a709a5fb270c6"
+  },
+  "GeneralSnakeProduct.lean": {
+    "sha256": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+    "source_scan": "passed",
+    "compiler_output": "GeneralSnakeProduct.lean:19:6: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nGeneralSnakeProduct.lean:22:6: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nTry this: abel_nf\n'MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MiklosPost.GeneralSnakeProduct.card_eq_product_orders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.mixed_relation_splits' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.invariant_zpow' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 5.003234083997086,
+    "olean_sha256": "8952a6a54e4dbe5229889875eda42c1269124be267d5d8b6093de53abe99b212"
+  },
+  "GeneralBounds.lean": {
+    "sha256": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.GeneralBounds.positive_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.losing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.V_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.W_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.U_ne_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.U_order_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.6470988749933895,
+    "olean_sha256": "1aea733dd2b2eff909ac7487b113b56fb4e029a93ea5a74c345bf05c0184ad76"
+  },
+  "GeneralStructure.lean": {
+    "sha256": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.GeneralConnected.Config.crossFlags_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.snake_card_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.164376541011734,
+    "olean_sha256": "cba8d3dc93051c60d712df37dc6182bc1013e6c79e78d4c3a5c4c29a6eebc479"
+  },
+  "GeneralSeeded.lean": {
+    "sha256": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+    "source_scan": "passed",
+    "compiler_output": "'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 2.877535457984777,
+    "olean_sha256": "eb8408f80d79c46cbb22f8488faec2d98da6b71ed6f523b6b58493e6b2b5b038"
+  },
+  "PaperStatementAudit.lean": {
+    "sha256": "4413837b1a99aefed1d0c0753b02404e659351c59af8be41a0b223a87aeb7a4d",
+    "source_scan": "passed",
+    "compiler_output": "PaperStatementAudit.original_integer_recurrence (a b c : \u2115) (ha : 0 < a) (hab : a < b) (hbc : b < c)\n  (hg : (a.gcd b).gcd c = 1) (w : \u2124 \u2192 Bool)\n  (rule : \u2200 (n : \u2124), 0 \u2264 n \u2192 (w n = false \u2194 w (n - \u2191a) = true \u2227 w (n - \u2191b) = true \u2227 w (n - \u2191c) = true)) :\n  \u2203 p,\n    0 < p \u2227\n      p < c ^ 2 \u2227\n        (\u2203 N, \u2200 (n : \u2115), N \u2264 n \u2192 w (\u2191n + \u2191p) = w \u2191n) \u2227\n          \u2200 (q : \u2115), 0 < q \u2192 (\u2203 N, \u2200 (n : \u2115), N \u2264 n \u2192 w (\u2191n + \u2191q) = w \u2191n) \u2192 p \u2264 q\nPaperStatementAudit.every_seed_has_original_recurrence (a b c : \u2115) (ha : 0 < a) (hab : a < b) (hbc : b < c)\n  (S : Fin c \u2192 Bool) :\n  \u2203 w,\n    (\u2200 (i : Fin c), w (\u2191\u2191i - \u2191c) = S i) \u2227\n      \u2200 (n : \u2124), 0 \u2264 n \u2192 (w n = false \u2194 w (n - \u2191a) = true \u2227 w (n - \u2191b) = true \u2227 w (n - \u2191c) = true)\n'PaperStatementAudit.original_integer_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PaperStatementAudit.every_seed_has_original_recurrence' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "exit_code": 0,
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "elapsed_seconds": 3.4473646669939626,
+    "olean_sha256": "cf7316ebce50c7d6d08f4bd806de0dce612fc86bb8b44cd53170c5e6ce17a4cf"
+  },
+  "Solution.lean": {
+    "sha256": "109bf4a2b6ff05edf96c6492ba000b5d62966426a00937df663e0b83701c155d",
+    "source_scan": "passed",
+    "compiler_output": "",
+    "exit_code": 0,
+    "dependency_reports": [],
+    "elapsed_seconds": 1.7075476659811102,
+    "olean_sha256": "bed7d716be63bfbaaeeb0cd52424172653b9a2548b3001bf2209ad4f23e133b3"
+  },
+  "final_theorems": {
+    "compiler_output": "'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPostOriginal.quadratic_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPostOriginal.every_seed_realized' depends on axioms: [propext, Quot.sound]\n",
+    "dependency_reports": [
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    "exact_statement_typecheck": "passed",
+    "exit_code": 0
+  },
+  "results/sat_2_26_28_2862.json": {
+    "moves": [
+      2,
+      26,
+      28
+    ],
+    "gcd": 2,
+    "word_length": 2862,
+    "least_period": 2862,
+    "primitive": true,
+    "threshold": 784,
+    "counterexample": false,
+    "prime_shift_mismatches": [
+      {
+        "prime": 2,
+        "shift": 1431,
+        "index": 0
+      },
+      {
+        "prime": 3,
+        "shift": 954,
+        "index": 0
+      },
+      {
+        "prime": 53,
+        "shift": 54,
+        "index": 7
+      }
+    ],
+    "seed": "1111111011110111100110110011",
+    "word_sha256": "d2a2c0eaa72bb195726c846383217c12bf013fc5ef7918a9c58a46313276ced7"
+  },
+  "results/perturb_best_cycle.json": {
+    "moves": [
+      93,
+      97,
+      190
+    ],
+    "gcd": 1,
+    "word_length": 24233,
+    "least_period": 24233,
+    "primitive": true,
+    "threshold": 36100,
+    "counterexample": false,
+    "prime_shift_mismatches": [
+      {
+        "prime": 11,
+        "shift": 2203,
+        "index": 0
+      },
+      {
+        "prime": 2203,
+        "shift": 11,
+        "index": 2
+      }
+    ],
+    "seed": "1011101110010001000100000110011001101110111011101110111011101110111111111111101110111011101110111111101111110111011111111111111011101110111011101110111011101010100000000011001100110011001100",
+    "word_sha256": "db1e274ebff7135ac809b578509d4ad746134f7a92ade13735f3797fbda23503"
+  },
+  "results/additive_sharpness_t10.json": {
+    "moves": [
+      31,
+      34,
+      65
+    ],
+    "gcd": 1,
+    "word_length": 3038,
+    "least_period": 3038,
+    "primitive": true,
+    "threshold": 4225,
+    "counterexample": false,
+    "prime_shift_mismatches": [
+      {
+        "prime": 2,
+        "shift": 1519,
+        "index": 0
+      },
+      {
+        "prime": 7,
+        "shift": 434,
+        "index": 2
+      },
+      {
+        "prime": 31,
+        "shift": 98,
+        "index": 2
+      }
+    ],
+    "seed": "10110110110110110110110110110111111110110110110110110110110110110",
+    "word_sha256": "f0090cdec9ba92aea4b688006b0ffb42a2469e5599f48ce615c7906789e71581"
+  },
+  "conjecture4_exact_statement": "proved",
+  "finished_at_utc": "2026-11-29T02:32:46.725214+00:00",
+  "elapsed_seconds": 58.9707473340095
+}

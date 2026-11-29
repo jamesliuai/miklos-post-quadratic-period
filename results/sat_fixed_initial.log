@@ -1,0 +1,10 @@
+a=1 b=31 c=32 p=1024 result=unknown elapsed=3.0063 reason=timeout
+a=1 b=31 c=32 p=1031 result=unknown elapsed=3.0038 reason=timeout
+a=2 b=29 c=32 p=1031 result=unsat elapsed=0.273881
+a=3 b=31 c=34 p=1163 result=unknown elapsed=3.00525 reason=timeout
+a=3 b=33 c=35 p=1229 result=unsat elapsed=0.445516
+a=3 b=33 c=37 p=1373 result=unsat elapsed=0.875395
+a=3 b=34 c=36 p=1297 result=unsat elapsed=0.524805
+a=4 b=59 c=64 p=4099 result=unknown elapsed=3.00509 reason=timeout
+a=4 b=60 c=65 p=4229 result=unknown elapsed=3.00201 reason=timeout
+a=5 b=94 c=100 p=10007 result=unknown elapsed=3.00178 reason=timeout

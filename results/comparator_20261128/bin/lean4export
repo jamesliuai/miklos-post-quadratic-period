@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Use the official exporter's Lean interpreter entry point on newer macOS."""
+from pathlib import Path
+import os
+import sys
+
+root = Path(__file__).resolve().parents[3]
+lean = root / ".tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean"
+main = root / ".tools/lean4export/Main.lean"
+os.execv(str(lean), [str(lean), "--run", str(main), "--"] + sys.argv[1:])

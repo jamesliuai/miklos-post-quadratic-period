@@ -1,0 +1,42 @@
+.tools/
+.lake/
+*.olean
+*.ilean
+*.o
+__pycache__/
+perturb_search
+sat_search
+/sat_range
+/inverse_general
+/inverse_lanes
+/toggle_winding
+/perturb_evolve
+/perturb_nonadditive
+/perturb_exception_walk
+/perturb_cutoffs
+/perturb_multiples
+
+# Local tools, build products, and machine-specific output.
+.DS_Store
+*.pyc
+*.trace
+*.hash
+*.dylib
+*.so
+*.a
+*.profraw
+/build/
+/dist/
+/results/local-verification.json
+/results/local-build.log
+
+# Downloaded third-party paper and rendered review pages (link to the source).
+/results/recheck_20261128/*.pdf
+/results/recheck_20261128/*.png
+
+# Credentials and editor-local settings never belong in a publication snapshot.
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/

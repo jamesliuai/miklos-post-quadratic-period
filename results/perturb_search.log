@@ -1,0 +1,101 @@
+DONE n=2 b=7 tests=0 cut=0 steps=0
+DONE n=2 b=9 tests=0 cut=0 steps=0
+BEST 1,24,26 p=25 ratio=0.0369822 n=2 b=13 mode=0 tests=1
+BEST 1,24,27 p=51 ratio=0.0699588 n=2 b=13 mode=0 tests=17
+BEST 1,25,26 p=101 ratio=0.149408 n=2 b=13 mode=0 tests=81
+BEST 1,25,26 p=203 ratio=0.300296 n=2 b=13 mode=1 tests=82
+BEST 1,25,26 p=301 ratio=0.445266 n=2 b=13 mode=2 tests=83
+BEST 1,25,26 p=303 ratio=0.448225 n=2 b=13 mode=6 tests=87
+BEST 1,26,27 p=368 ratio=0.504801 n=2 b=13 mode=1 tests=162
+BEST 3,26,29 p=434 ratio=0.516052 n=2 b=13 mode=4 tests=757
+DONE n=2 b=13 tests=1136 cut=0 steps=269889
+DONE n=2 b=21 tests=2304 cut=0 steps=900133
+BEST 2,35,37 p=714 ratio=0.521549 n=3 b=11 mode=1 tests=2930
+DONE n=3 b=11 tests=3968 cut=0 steps=1538956
+DONE n=3 b=13 tests=5632 cut=0 steps=2392023
+DONE n=3 b=17 tests=7280 cut=0 steps=3631266
+DONE n=3 b=25 tests=8928 cut=0 steps=5990312
+DONE n=4 b=15 tests=10400 cut=0 steps=7513904
+DONE n=4 b=17 tests=11888 cut=0 steps=9479444
+DONE n=4 b=21 tests=13360 cut=0 steps=12149398
+DONE n=4 b=29 tests=14832 cut=0 steps=16731479
+DONE n=5 b=19 tests=16512 cut=0 steps=20477986
+DONE n=5 b=21 tests=18224 cut=0 steps=24841185
+DONE n=5 b=25 tests=19904 cut=0 steps=30970466
+DONE n=5 b=33 tests=21632 cut=0 steps=40887924
+DONE n=6 b=23 tests=23184 cut=0 steps=47622017
+DONE n=6 b=25 tests=24736 cut=0 steps=55414777
+DONE n=6 b=29 tests=26272 cut=0 steps=65108486
+DONE n=6 b=37 tests=27824 cut=0 steps=80721503
+DONE n=7 b=27 tests=29536 cut=0 steps=93046981
+DONE n=7 b=29 tests=31264 cut=0 steps=107408192
+DONE n=7 b=33 tests=32976 cut=0 steps=125504027
+DONE n=7 b=41 tests=34704 cut=0 steps=151780691
+DONE n=8 b=31 tests=36144 cut=0 steps=169433544
+DONE n=8 b=33 tests=37632 cut=0 steps=189689731
+DONE n=8 b=37 tests=39072 cut=0 steps=211472720
+DONE n=8 b=45 tests=40592 cut=0 steps=247599124
+DONE n=9 b=35 tests=42352 cut=0 steps=279775125
+DONE n=9 b=37 tests=44128 cut=0 steps=318413094
+DONE n=9 b=41 tests=45904 cut=0 steps=362642267
+DONE n=9 b=49 tests=47664 cut=0 steps=419436002
+DONE n=10 b=39 tests=49184 cut=0 steps=461213982
+DONE n=10 b=41 tests=50704 cut=0 steps=505865313
+DONE n=10 b=45 tests=52208 cut=0 steps=557884817
+DONE n=10 b=53 tests=53712 cut=0 steps=625892680
+DONE n=11 b=43 tests=55376 cut=0 steps=689449029
+DONE n=11 b=45 tests=57072 cut=0 steps=756379394
+DONE n=11 b=49 tests=58752 cut=0 steps=836521213
+DONE n=11 b=57 tests=60464 cut=0 steps=939495119
+DONE n=12 b=47 tests=62016 cut=0 steps=1020116694
+DONE n=12 b=49 tests=63584 cut=0 steps=1108706538
+DONE n=12 b=53 tests=65104 cut=0 steps=1202005360
+DONE n=12 b=61 tests=66656 cut=0 steps=1338746867
+DONE n=13 b=51 tests=68368 cut=0 steps=1458760514
+DONE n=13 b=53 tests=70096 cut=0 steps=1593309954
+DONE n=13 b=57 tests=71808 cut=0 steps=1733992774
+DONE n=13 b=65 tests=73520 cut=0 steps=1900439900
+DONE n=14 b=55 tests=74960 cut=0 steps=2022321767
+DONE n=14 b=57 tests=76464 cut=0 steps=2171201665
+DONE n=14 b=61 tests=77920 cut=0 steps=2316323571
+DONE n=14 b=69 tests=79424 cut=0 steps=2518021340
+DONE n=15 b=59 tests=81200 cut=0 steps=2722862751
+DONE n=15 b=61 tests=82976 cut=0 steps=2945565876
+DONE n=15 b=65 tests=84752 cut=0 steps=3198996139
+DONE n=15 b=73 tests=86544 cut=0 steps=3525065412
+DONE n=16 b=63 tests=88048 cut=0 steps=3749284867
+DONE n=16 b=65 tests=89552 cut=0 steps=3983754746
+DONE n=16 b=69 tests=91040 cut=0 steps=4224542215
+DONE n=16 b=77 tests=92544 cut=0 steps=4530805705
+DONE n=17 b=67 tests=94224 cut=0 steps=4837078555
+DONE n=17 b=69 tests=95936 cut=0 steps=5143673323
+DONE n=17 b=73 tests=97600 cut=0 steps=5494281600
+DONE n=17 b=81 tests=99312 cut=0 steps=5937506195
+DONE n=18 b=71 tests=100864 cut=0 steps=6306026219
+DONE n=18 b=73 tests=102416 cut=0 steps=6699023427
+DONE n=18 b=77 tests=103952 cut=0 steps=7099179133
+DONE n=18 b=85 tests=105504 cut=0 steps=7586689158
+DONE n=19 b=75 tests=107216 cut=0 steps=8049275271
+DONE n=19 b=77 tests=108928 cut=0 steps=8549876623
+DONE n=19 b=81 tests=110656 cut=0 steps=9088785171
+DONE n=19 b=89 tests=112400 cut=0 steps=9739257981
+DONE n=20 b=79 tests=113856 cut=0 steps=10194766221
+DONE n=20 b=81 tests=115376 cut=0 steps=10727570715
+DONE n=20 b=85 tests=116832 cut=0 steps=11224018449
+DONE n=20 b=93 tests=118320 cut=0 steps=11844334618
+DONE n=21 b=83 tests=120096 cut=0 steps=12545416987
+DONE n=21 b=85 tests=121856 cut=0 steps=13242947414
+DONE n=21 b=89 tests=123648 cut=0 steps=14103491931
+DONE n=21 b=97 tests=125408 cut=0 steps=15070157507
+DONE n=22 b=87 tests=126912 cut=0 steps=15782378581
+DONE n=22 b=89 tests=128416 cut=0 steps=16536995163
+DONE n=22 b=93 tests=129904 cut=0 steps=17331962815
+DONE n=22 b=101 tests=131408 cut=0 steps=18294117528
+DONE n=23 b=91 tests=133056 cut=0 steps=19203100220
+DONE n=23 b=93 tests=134768 cut=0 steps=20194428437
+DONE n=23 b=97 tests=136400 cut=0 steps=21072211572
+DONE n=23 b=105 tests=138112 cut=0 steps=22179493489
+DONE n=24 b=95 tests=139664 cut=0 steps=23172929133
+DONE n=24 b=97 tests=141200 cut=0 steps=24187863862
+DONE n=24 b=101 tests=142752 cut=2 steps=25256200622
+DONE n=24 b=109 tests=144304 cut=55 steps=26470070823

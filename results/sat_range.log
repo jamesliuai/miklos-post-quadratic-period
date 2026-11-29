@@ -1,0 +1,6 @@
+A=2,27,28 range=784:1568 result=unknown elapsed=10.0014 reason=timeout
+A=3,26,28 range=784:1568 result=unknown elapsed=10.0051 reason=timeout
+A=11,25,28 range=784:1568 result=unknown elapsed=10.0019 reason=timeout
+A=17,25,29 range=841:1682 result=unknown elapsed=10.0042 reason=timeout
+A=19,27,31 range=961:1922 result=unknown elapsed=10.0051 reason=timeout
+A=1,31,32 range=1024:2048 result=unknown elapsed=10.0049 reason=timeout

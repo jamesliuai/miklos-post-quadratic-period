@@ -1,0 +1,21 @@
+{
+  "QuadraticPeriod.lean": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+  "ExactCover.lean": "8df9025d06baed21c0a0d34cca6b5b4a854b0e7bbc3800c8d0667335276196ab",
+  "SeedBridge.lean": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+  "AdditiveLocal.lean": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+  "AdditiveConnected.lean": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+  "AdditiveAlgebra.lean": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+  "AdditivePeriod.lean": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+  "AdditiveLift.lean": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+  "AdditiveSeeded.lean": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+  "GeneralConnected.lean": "0be49c2a8e113b4ba2a1b39b53593cd5a35f3cf5e51adecd531bdd99a8b4015e",
+  "GeneralFinite.lean": "e5386cb087eb3768aa3de3605abbc28af1763a6578368eecec63912685f623f9",
+  "GeneralLocal.lean": "618d01a3176688cc6899c1775f4ff32c32fdee35c03956d78ad948a05d02791c",
+  "GeneralCyclicBridge.lean": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+  "GeneralCommutation.lean": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+  "GeneralSnakeProduct.lean": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+  "GeneralBounds.lean": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428",
+  "GeneralStructure.lean": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+  "GeneralSeeded.lean": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+  "PaperStatementAudit.lean": "4413837b1a99aefed1d0c0753b02404e659351c59af8be41a0b223a87aeb7a4d"
+}

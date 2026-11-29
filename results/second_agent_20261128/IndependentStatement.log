@@ -1,0 +1,6 @@
+'IndependentSecondAgent.original_recurrence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentSecondAgent.signedPlay_seed' depends on axioms: [propext, Quot.sound]
+'IndependentSecondAgent.signedPlay_recurrence' depends on axioms: [propext, Quot.sound]
+'IndependentSecondAgent.all_seeds_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]

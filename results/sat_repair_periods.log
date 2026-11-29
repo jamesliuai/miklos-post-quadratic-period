@@ -1,0 +1,10 @@
+a=2 b=26 c=28 p=2862 result=sat elapsed=0.142437 MOVES=2,26,28 output=results/sat_2_26_28_2862.json
+a=2 b=27 c=28 p=1431 result=unsat elapsed=1.13406
+a=2 b=27 c=28 p=2862 result=unsat elapsed=3.67669
+a=3 b=26 c=28 p=1431 result=unsat elapsed=0.234206
+a=2 b=26 c=29 p=2862 result=unsat elapsed=1.99562
+a=2 b=26 c=29 p=1431 result=unsat elapsed=0.587079
+a=0 b=0 c=29 p=870 result=unknown elapsed=10.0057 reason=timeout
+a=0 b=0 c=28 p=841 result=unknown elapsed=10.0014 reason=timeout
+a=0 b=0 c=27 p=841 result=unknown elapsed=10.0051 reason=timeout
+a=0 b=0 c=26 p=729 result=unknown elapsed=10.0051 reason=timeout

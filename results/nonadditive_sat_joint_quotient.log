@@ -1,0 +1,13 @@
+mode=quotient p=11 fixed1=1 unsat sec=0.00171275
+mode=quotient p=13 fixed1=1 unsat sec=0.000850875
+mode=quotient p=17 fixed1=1 unsat sec=0.00181221
+mode=quotient p=19 fixed1=1 unsat sec=0.00323442
+mode=quotient p=23 fixed1=1 unsat sec=0.0101841
+mode=quotient p=29 fixed1=1 unsat sec=0.0456199
+mode=quotient p=31 fixed1=1 unsat sec=0.0585732
+mode=quotient p=37 fixed1=1 unsat sec=0.132375
+mode=quotient p=43 fixed1=1 unsat sec=0.152664
+mode=quotient p=47 fixed1=1 unsat sec=0.190215
+mode=quotient p=53 fixed1=1 unsat sec=0.301153
+mode=quotient p=61 fixed1=1 unsat sec=0.430956
+mode=quotient p=71 fixed1=1 unsat sec=0.860587

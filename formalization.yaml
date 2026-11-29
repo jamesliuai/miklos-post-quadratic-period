@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A proof of the Miklós–Post quadratic period conjecture"
+  description: >-
+    For all positive ordered moves a < b < c with joint gcd one and every
+    binary seed, the least positive eventual period is strictly less than c^2.
+  authors: ["James Liu"]
+  responsible_maintainers: ["James Liu (jamesliuai)"]
+  license: MIT
+sources:
+  - title: "Superpolynomial period lengths of the winning positions in the subtraction game"
+    authors: ["István Miklós", "Logan Post"]
+    id: "https://arxiv.org/abs/2312.02426v1"
+    type: article
+    location: "Recurrence (1), Definitions 2–3, and Conjecture 4"
+    relationship: independently-proves
+    note: "Source of the conjecture; not a prior proof of this result. No author endorsement is claimed."
+  - title: "A proof of the Miklós–Post quadratic period conjecture"
+    authors: ["James Liu"]
+    id: "general_proof.md"
+    type: original-proof
+    relationship: formalizes
+    note: "Developed with substantial AI assistance; see AUTHORSHIP.md."
+classification:
+  arxiv: ["math.CO"]
+status:
+  scope: "Complete proof of the unrestricted, all-seeds Conjecture 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: MiklosPost.conjecture4_proved
+      file: GeneralSeeded.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+    - declaration: MiklosPost.published_conjecture4_proved
+      file: GeneralSeeded.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+    - declaration: MiklosPostOriginal.quadratic_period
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: MiklosPostOriginal.every_seed_realized
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.19.0, Mathlib, Python, C++/Z3 searches, and separate AI audits."
+      prompting_notes: >-
+        Human-directed mathematical exploration, proof development,
+        formalization, independent statement review, and publication preparation.
+  notes: >-
+    Substantial AI assistance. Exact model versions for historical runs,
+    comprehensive prompts, wall time, and costs were not preserved in the
+    retained artifacts. See AUTHORSHIP.md for the human and AI roles.
+fidelity:
+  divergences: >-
+    Uses recurrence (1) and negative-heap seeds. Corrects the indexing typo
+    in the paper's displayed state map (3). Requires positive periods and
+    retains the strict bound, all seeds, and joint gcd hypothesis. See the
+    independent statement audit for the correspondence.
+review:
+  status: agent-reviewed
+  reviewers: ["Separate AI agents; see archived audit reports"]
+  notes: >-
+    Lean compilation and axiom audits passed. Archived Comparator verification
+    passed Lean and Nanoda replay and two negative controls using compatible
+    official algorithm sources and a custom macOS sandbox adapter. This is not
+    human peer review, novelty certification, or Palomar registration.
+alignment:
+  namespace: MiklosPost
+  statements:
+    - source: "Miklós–Post Conjecture 4"
+      lean: MiklosPost.published_conjecture4_proved
+      module: GeneralSeeded.lean
+      status: proved
+      note: "Original heap indexing; strict least positive eventual-period bound for every seed."
+limitations:
+  palomar_submission_ready: false
+  notes: >-
+    Lean 4.19.0 sources use the older module format. Current Palomar requires
+    a supported toolchain and module headers throughout the repository.
+    Migration and a current Comparator rerun remain necessary. The historical
+    Comparator setup is not installed by the standard setup script.
+acknowledgements: "Lean, Mathlib, Comparator, lean4export, lean4checker, and Nanoda maintainers."

@@ -1,0 +1,26 @@
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralCommutation.lean:16:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.zeroLabel_at':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'MiklosPost.GeneralConnected.Config.snake_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.uniform_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.all_w_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralCommutation.lean:117:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapBC':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralCommutation.lean:128:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapAB':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralCommutation.lean:139:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_rotate':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'MiklosPost.GeneralConnected.Config.badUV_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.uv_flags_of_not_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.all_flags_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

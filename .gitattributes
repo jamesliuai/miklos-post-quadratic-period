@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve historical evidence byte-for-byte, including deliberate fixtures.
+/results/** -text
+/results/**/*.log whitespace=-blank-at-eof

@@ -1,0 +1,90 @@
+[
+  {
+    "moves": [
+      11,
+      16,
+      20
+    ],
+    "short_seed": "01011111011",
+    "full_seed": "11111111101011111011",
+    "expected_period": 61,
+    "observed_exact_period": 61
+  },
+  {
+    "moves": [
+      3,
+      11,
+      21
+    ],
+    "short_seed": "0010110",
+    "full_seed": "111111111111110010110",
+    "expected_period": 61,
+    "observed_exact_period": 61
+  },
+  {
+    "moves": [
+      7,
+      17,
+      23
+    ],
+    "short_seed": "010010011",
+    "full_seed": "11111111111111010010011",
+    "expected_period": 73,
+    "observed_exact_period": 73
+  },
+  {
+    "moves": [
+      10,
+      21,
+      23
+    ],
+    "short_seed": "00101111",
+    "full_seed": "11111111111111100101111",
+    "expected_period": 78,
+    "observed_exact_period": 78
+  },
+  {
+    "moves": [
+      5,
+      11,
+      24
+    ],
+    "short_seed": "01100011010",
+    "full_seed": "111111111111101100011010",
+    "expected_period": 65,
+    "observed_exact_period": 65
+  },
+  {
+    "moves": [
+      11,
+      16,
+      25
+    ],
+    "short_seed": "01101001111",
+    "full_seed": "1111111111111101101001111",
+    "expected_period": 56,
+    "observed_exact_period": 56
+  },
+  {
+    "moves": [
+      16,
+      21,
+      25
+    ],
+    "short_seed": "001011110111011",
+    "full_seed": "1111111111001011110111011",
+    "expected_period": 61,
+    "observed_exact_period": 61
+  },
+  {
+    "moves": [
+      13,
+      23,
+      25
+    ],
+    "short_seed": "0011010011111",
+    "full_seed": "1111111111110011010011111",
+    "expected_period": 83,
+    "observed_exact_period": 83
+  }
+]

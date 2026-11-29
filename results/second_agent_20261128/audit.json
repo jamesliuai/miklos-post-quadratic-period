@@ -1,0 +1,206 @@
+{
+  "verdict": "PASS",
+  "scope": "The original Conjecture 4 interpreted through recurrence (1), standard positive period length, and the stated negative-index seed convention; equation (3) needs its evident indexing correction.",
+  "formal_build_pass": true,
+  "local_modules_recompiled": 17,
+  "local_source_lines_recompiled": 3603,
+  "sources_unchanged": true,
+  "statement_bridge_pass": true,
+  "comparator_statement_review_pass": true,
+  "comparator_execution_verified_by_this_agent": false,
+  "accepted_final_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "custom_axioms_or_sorry_in_final_dependency_set": false,
+  "source_scan_file": "source_scan.json",
+  "independent_agent_artifacts": {
+    "IndependentStatement.lean": "efcdac0a7c8035a64b415014c6157c62a8fbb15e4d83d7fc0e8fa48d9957680e",
+    "fresh_check.py": "3e4fd23de553a49beb0d782200af88d4f88c0136e46fdf994b424a3887d7fb49",
+    "check_statement.py": "67d70ed9663a54bc651bfbdfa8eb3098c5cd8e6760123c536327f9d35b29504a"
+  },
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/abs/2312.02426v1",
+      "role": "Version identification"
+    },
+    {
+      "url": "https://arxiv.org/html/2312.02426v1",
+      "role": "Recurrence (1), equations (2)-(3), Definitions 2-3, Conjecture 4"
+    }
+  ],
+  "material_findings": [
+    {
+      "severity": "clarification",
+      "item": "Paper equation (3) has malformed coordinate indices and omits a retained coordinate; the Lean definition follows recurrence (1) and the correct seed shift."
+    }
+  ],
+  "limitations": [
+    "No independent reimplementation of the Lean kernel or fresh upstream mathlib rebuild. Standard toolchain/library trust remains.",
+    "This agent reviewed Comparator challenge coverage only; execution and macOS isolation were audited separately by the parent agent.",
+    "Independent audit of the existing proof is not a wholly separate mathematical proof discovery."
+  ],
+  "build_log_summary": {
+    "GeneralConnected": {
+      "warning_count": 29,
+      "axiom_lines": [
+        "'MiklosPost.GeneralConnected.Config.extension_steps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.nat_gcd_three_projection_surjective' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.GeneralConnected.zmod_generation' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    "GeneralFinite": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.GeneralFinite.pair_balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralFinite.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralFinite.uniform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralLocal": {
+      "warning_count": 20,
+      "axiom_lines": [
+        "'MiklosPost.GeneralConnected.Config.no_both_back' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.badUV_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.badUV_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralCommutation": {
+      "warning_count": 4,
+      "axiom_lines": [
+        "'MiklosPost.GeneralConnected.Config.snake_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.uniform_global' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.all_w_period' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.badUV_period' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.uv_flags_of_not_period' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.all_flags_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralSnakeProduct": {
+      "warning_count": 2,
+      "axiom_lines": [
+        "'MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels' depends on axioms: [propext,",
+        "'MiklosPost.GeneralSnakeProduct.card_eq_product_orders' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralSnakeProduct.mixed_relation_splits' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.GeneralSnakeProduct.invariant_zpow' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer' depends on axioms: [propext,",
+        "'MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralStructure": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.GeneralConnected.Config.crossFlags_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralConnected.Config.snake_card_product' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "QuadraticPeriod": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.play_valid' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.valid_eq_play' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.conjecture4_iff_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.refute_of_periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.cyclic_valid' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.refute_of_cyclic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.conjecture4_iff_published' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    "SeedBridge": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.valid_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.play_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.eventual_to_cyclic' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.cyclic_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.integer_period_to_eventual' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.conjecture4_iff_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralCyclicBridge": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.GeneralCyclicBridge.cyclicConfig' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralCyclicBridge.cyclicConfig_generation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralCyclicBridge.word_translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralCyclicBridge.translation_period_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralBounds": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.GeneralBounds.positive_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralBounds.losing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralBounds.V_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralBounds.W_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralBounds.U_ne_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.GeneralBounds.U_order_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "AdditiveLocal": {
+      "warning_count": 2,
+      "axiom_lines": [
+        "'MiklosPost.Additive.Config.S_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.Additive.Config.T_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.Additive.Config.forbidden_forward' depends on axioms: [propext]",
+        "'MiklosPost.Additive.Config.snake_right_iff' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.Additive.Config.S_T_commute' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "AdditiveConnected": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.Additive.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.Additive.Config.snake_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "AdditiveAlgebra": {
+      "warning_count": 2,
+      "axiom_lines": [
+        "'MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.AdditiveAlgebra.deck_count_identity' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.AdditiveAlgebra.projected_translation_identity' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.AdditiveAlgebra.additive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    "AdditivePeriod": {
+      "warning_count": 3,
+      "axiom_lines": [
+        "'MiklosPost.Additive.Config.exists_bounded_translation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.Additive.Config.exists_short_translation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "AdditiveLift": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.Additive.liftConfig' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.Additive.integer_additive_period' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.Additive.liftConfig_deck' depends on axioms: [propext, Quot.sound]",
+        "'MiklosPost.Additive.additive_gcd_iff' depends on axioms: [propext]",
+        "'MiklosPost.Additive.nat_coprime_projection_surjective' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    "AdditiveSeeded": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.additive_seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.additive_published_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GeneralSeeded": {
+      "warning_count": 0,
+      "axiom_lines": [
+        "'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the exact commit used; see PUBLICATION.md."
+type: software
+title: "A proof of the Miklós–Post quadratic period conjecture"
+authors:
+  - family-names: Liu
+    given-names: James
+    alias: jamesliuai
+    website: "https://github.com/jamesliuai"
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/jamesliuai/miklos-post-quadratic-period"
+url: "https://github.com/jamesliuai/miklos-post-quadratic-period"
+license: MIT
+abstract: >-
+  A Lean 4 formalization and accompanying mathematical proof of Conjecture 4
+  of Miklós and Post: for three positive ordered subtraction moves with joint
+  gcd one, every binary seed has least positive eventual period strictly
+  below the square of the largest move. Includes an AI-assistance disclosure,
+  pinned dependencies, statement-alignment audits, verification scripts,
+  and an archive of exploratory computations. No peer-review or priority
+  certification is claimed by this metadata.
+keywords:
+  - Lean
+  - formal verification
+  - subtraction games
+  - combinatorial game theory
+  - eventual periodicity

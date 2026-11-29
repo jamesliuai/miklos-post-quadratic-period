@@ -1,0 +1,69 @@
+Independent Comparator execution review — 2026-11-28
+
+VERDICT: PASS for the configured mathematical checking run. No material
+proof-checking bypass was found. This is a custom macOS sandbox run, not
+a validation of stock Linux Landrun isolation.
+
+I reviewed config.log, config_result.json, tooling.json, native_link.json,
+the two adapters, sandbox_controls.json, both negative-control sources and
+results, and the actual Comparator Main/Compare/Axioms/Util source. I also
+inspected the official exporter entry point, Lean4Checker replay, and the
+Nanoda checking entry point. I ran no new build and changed no proof source.
+
+The positive configuration names both independently reviewed theorem
+targets, permits only propext/Classical.choice/Quot.sound, and explicitly
+enables Nanoda. The recorded process exits zero after these log messages:
+  Nanoda kernel accepts the solution
+  Lean default kernel accepts the solution
+  Your solution is okay!
+
+The source control flow justifies their interpretation. Comparator first
+compares target declaration types and their recursively referenced
+definitions, including kernel primitives and the legal axioms. It then
+requires theorem declarations and recursively rejects illegal axioms in
+their proof/type dependencies. Only after those steps does it run Nanoda
+on the export with unpermitted_axiom_hard_error=true, and replay the
+solution into an empty Lean environment. Replay calls addDeclCore at
+trust level zero and checks generated constructors/recursors. Although
+replay excludes unsafe/partial declarations, Nanoda rejects those exported
+definitions and the reviewed proof has none. This is not an accepted
+axiomatic placeholder or just a Lake build-success result.
+
+Both negative controls compiled successfully, then exited one at the
+intended Comparator check. Weakening the bound to p<c²+1 was rejected as
+a theorem-statement mismatch. Introducing forbidden_assumption : False
+was rejected as an illegal axiom. These validate the actual rejection
+paths for the two relevant failure modes; they are not exhaustive tests
+of checker correctness.
+
+I independently verified that all copied original proof files match the
+hashes from my earlier fresh-source audit, all positive-run hashed inputs
+remain unchanged, and the current Comparator/Nanoda executable hashes
+match tooling.json. Comparator commit is
+97ef939c9fe3f8abf93e4adb654517476da7a66f. Its algorithm sources match the
+checked-out upstream commit; only Lake dependency configuration and the
+toolchain pin differ. lean4export and lean4checker working trees are
+clean. The recorded native link includes the actual comparator/export/
+replay object files; its extra -Wl,-no_data_const flag changes macOS
+linking behavior, not the proof-validation algorithm. The exporter
+adapter executes the official Main.lean with Lean --run and forwards
+arguments; it does not fabricate an export or a success response.
+
+The sandbox adapter invokes /usr/bin/sandbox-exec with deny-default,
+read access, writes limited to explicitly supplied resolved paths, and
+no network allow rule. There is no permissive fallback. Unknown options
+fail. The recorded controls confirm denial of a protected-file write,
+permission for a build-directory write, and denial of a loopback socket
+bind. The protected file remained unchanged.
+
+Important limit: the adapter allows process* and mach-lookup broadly and
+does not enforce Linux execute-path allowlists. Those wider permissions,
+and the different operating-system sandbox, mean the controls do not
+establish adversarial equivalence to the official Linux threat model or
+prove every possible IPC-mediated escape impossible. No such escape or
+algorithmic bypass was observed in this run. The supported claim is
+successful structural/axiom comparison plus Nanoda and Lean replay under
+the disclosed macOS adapter. I inspected the recorded run rather than
+independently rerunning it; normal toolchain, OS, and binary-provenance
+trust remains. Hashes and exact evidence references are in
+execution_addendum.json.

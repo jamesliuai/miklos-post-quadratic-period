@@ -1,0 +1,11 @@
+case=0 initial=654 best=26 p=2860
+case=10 initial=653 best=21 p=2860
+case=20 initial=748 best=6 p=2860
+case=30 initial=1249 best=39 p=4828
+case=40 initial=1126 best=26 p=4828
+case=50 initial=1726 best=95 p=7308
+case=60 initial=1725 best=160 p=7308
+case=70 initial=1880 best=87 p=7308
+case=80 initial=2637 best=139 p=10300
+case=90 initial=2454 best=109 p=10300
+DONE cases=100

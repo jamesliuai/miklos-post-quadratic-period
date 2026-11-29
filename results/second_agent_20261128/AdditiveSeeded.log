@@ -1,0 +1,2 @@
+'MiklosPost.additive_seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.additive_published_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

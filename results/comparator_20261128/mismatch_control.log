@@ -1,0 +1,274 @@
+Building Challenge
+⚠ [417/417] Replayed Challenge
+warning: ././././Challenge.lean:7:8: declaration uses 'sorry'
+warning: ././././Challenge.lean:19:8: declaration uses 'sorry'
+Build completed successfully.
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, MiklosPostOriginal.quadratic_period, MiklosPostOriginal.every_seed_realized, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from Challenge
+Building MismatchSolution
+⚠ [2793/2811] Replayed GeneralConnected
+info: ././././GeneralConnected.lean:115:55: Try this: abel_nf
+warning: ././././GeneralConnected.lean:115:43: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:115:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:115:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././GeneralConnected.lean:236:48: Try this: abel_nf
+info: ././././GeneralConnected.lean:238:48: Try this: abel_nf
+info: ././././GeneralConnected.lean:239:48: Try this: abel_nf
+warning: ././././GeneralConnected.lean:226:29: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:236:36: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:238:36: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:239:36: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:226:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:226:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:236:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:236:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:238:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:238:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:239:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:239:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:242:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:242:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././GeneralConnected.lean:265:43: Try this: abel_nf
+warning: ././././GeneralConnected.lean:256:29: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:265:31: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralConnected.lean:256:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:256:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:265:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:265:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:275:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:275:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:307:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:307:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:311:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralConnected.lean:311:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././GeneralConnected.lean:343:0: 'MiklosPost.GeneralConnected.Config.extension_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralConnected.lean:344:0: 'MiklosPost.GeneralConnected.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralConnected.lean:362:0: 'MiklosPost.GeneralConnected.nat_gcd_three_projection_surjective' depends on axioms: [propext, Quot.sound]
+info: ././././GeneralConnected.lean:376:0: 'MiklosPost.GeneralConnected.zmod_generation' depends on axioms: [propext, Quot.sound]
+ℹ [2794/2811] Replayed GeneralFinite
+info: ././././GeneralFinite.lean:98:0: 'MiklosPost.GeneralFinite.pair_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralFinite.lean:99:0: 'MiklosPost.GeneralFinite.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralFinite.lean:100:0: 'MiklosPost.GeneralFinite.uniform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2795/2811] Replayed GeneralLocal
+info: ././././GeneralLocal.lean:124:76: Try this: abel_nf
+info: ././././GeneralLocal.lean:126:74: Try this: abel_nf
+info: ././././GeneralLocal.lean:127:74: Try this: abel_nf
+warning: ././././GeneralLocal.lean:124:64: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralLocal.lean:126:62: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralLocal.lean:127:62: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GeneralLocal.lean:124:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:124:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:124:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:126:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:126:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:126:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:127:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:127:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:127:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:416:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:420:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:427:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:437:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:442:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:453:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:469:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././GeneralLocal.lean:487:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././GeneralLocal.lean:503:0: 'MiklosPost.GeneralConnected.Config.no_both_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralLocal.lean:504:0: 'MiklosPost.GeneralConnected.Config.badUV_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralLocal.lean:505:0: 'MiklosPost.GeneralConnected.Config.badUV_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2796/2811] Replayed GeneralCommutation
+warning: ././././GeneralCommutation.lean:16:0: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.zeroLabel_at':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././GeneralCommutation.lean:72:0: 'MiklosPost.GeneralConnected.Config.snake_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCommutation.lean:114:0: 'MiklosPost.GeneralConnected.Config.uniform_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCommutation.lean:115:0: 'MiklosPost.GeneralConnected.Config.all_w_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././GeneralCommutation.lean:117:0: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapBC':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././GeneralCommutation.lean:128:0: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapAB':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././GeneralCommutation.lean:139:0: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_rotate':
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././GeneralCommutation.lean:180:0: 'MiklosPost.GeneralConnected.Config.badUV_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCommutation.lean:181:0: 'MiklosPost.GeneralConnected.Config.uv_flags_of_not_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCommutation.lean:205:0: 'MiklosPost.GeneralConnected.Config.all_flags_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2797/2811] Replayed GeneralSnakeProduct
+warning: ././././GeneralSnakeProduct.lean:19:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././GeneralSnakeProduct.lean:22:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././GeneralSnakeProduct.lean:186:52: Try this: abel_nf
+info: ././././GeneralSnakeProduct.lean:366:0: 'MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././GeneralSnakeProduct.lean:367:0: 'MiklosPost.GeneralSnakeProduct.card_eq_product_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralSnakeProduct.lean:368:0: 'MiklosPost.GeneralSnakeProduct.mixed_relation_splits' depends on axioms: [propext, Quot.sound]
+info: ././././GeneralSnakeProduct.lean:369:0: 'MiklosPost.GeneralSnakeProduct.invariant_zpow' depends on axioms: [propext, Quot.sound]
+info: ././././GeneralSnakeProduct.lean:370:0: 'MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one' depends on axioms: [propext, Quot.sound]
+info: ././././GeneralSnakeProduct.lean:371:0: 'MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././GeneralSnakeProduct.lean:372:0: 'MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2798/2811] Replayed GeneralStructure
+info: ././././GeneralStructure.lean:88:0: 'MiklosPost.GeneralConnected.Config.crossFlags_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralStructure.lean:89:0: 'MiklosPost.GeneralConnected.Config.snake_card_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2799/2811] Replayed QuadraticPeriod
+info: ././././QuadraticPeriod.lean:164:0: 'MiklosPost.play_valid' depends on axioms: [propext, Quot.sound]
+info: ././././QuadraticPeriod.lean:165:0: 'MiklosPost.valid_eq_play' depends on axioms: [propext, Quot.sound]
+info: ././././QuadraticPeriod.lean:166:0: 'MiklosPost.conjecture4_iff_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QuadraticPeriod.lean:167:0: 'MiklosPost.refute_of_periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QuadraticPeriod.lean:219:0: 'MiklosPost.cyclic_valid' depends on axioms: [propext, Quot.sound]
+info: ././././QuadraticPeriod.lean:220:0: 'MiklosPost.refute_of_cyclic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QuadraticPeriod.lean:234:0: 'MiklosPost.conjecture4_iff_published' depends on axioms: [propext, Quot.sound]
+info: ././././QuadraticPeriod.lean:235:0: 'MiklosPost.losing_cnf' does not depend on any axioms
+info: ././././QuadraticPeriod.lean:236:0: 'MiklosPost.winning_to_losing' does not depend on any axioms
+ℹ [2800/2811] Replayed SeedBridge
+info: ././././SeedBridge.lean:168:0: 'MiklosPost.valid_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SeedBridge.lean:169:0: 'MiklosPost.play_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SeedBridge.lean:170:0: 'MiklosPost.eventual_to_cyclic' depends on axioms: [propext, Quot.sound]
+info: ././././SeedBridge.lean:171:0: 'MiklosPost.cyclic_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SeedBridge.lean:172:0: 'MiklosPost.integer_period_to_eventual' depends on axioms: [propext, Quot.sound]
+info: ././././SeedBridge.lean:173:0: 'MiklosPost.conjecture4_iff_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2801/2811] Replayed GeneralCyclicBridge
+info: ././././GeneralCyclicBridge.lean:136:0: 'MiklosPost.GeneralCyclicBridge.cyclicConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCyclicBridge.lean:137:0: 'MiklosPost.GeneralCyclicBridge.cyclicConfig_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCyclicBridge.lean:138:0: 'MiklosPost.GeneralCyclicBridge.word_translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCyclicBridge.lean:139:0: 'MiklosPost.GeneralCyclicBridge.translation_period_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralCyclicBridge.lean:140:0: 'MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2802/2811] Replayed GeneralBounds
+info: ././././GeneralBounds.lean:168:0: 'MiklosPost.GeneralBounds.positive_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralBounds.lean:169:0: 'MiklosPost.GeneralBounds.losing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralBounds.lean:170:0: 'MiklosPost.GeneralBounds.V_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralBounds.lean:171:0: 'MiklosPost.GeneralBounds.W_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralBounds.lean:172:0: 'MiklosPost.GeneralBounds.U_ne_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralBounds.lean:173:0: 'MiklosPost.GeneralBounds.U_order_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2803/2811] Replayed AdditiveLocal
+warning: ././././AdditiveLocal.lean:219:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././AdditiveLocal.lean:224:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././AdditiveLocal.lean:317:0: 'MiklosPost.Additive.Config.S_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveLocal.lean:318:0: 'MiklosPost.Additive.Config.T_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveLocal.lean:319:0: 'MiklosPost.Additive.Config.forbidden_forward' depends on axioms: [propext]
+info: ././././AdditiveLocal.lean:320:0: 'MiklosPost.Additive.Config.snake_right_iff' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveLocal.lean:321:0: 'MiklosPost.Additive.Config.S_T_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2804/2811] Replayed AdditiveConnected
+info: ././././AdditiveConnected.lean:286:0: 'MiklosPost.Additive.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveConnected.lean:287:0: 'MiklosPost.Additive.Config.snake_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2805/2811] Replayed AdditiveAlgebra
+warning: ././././AdditiveAlgebra.lean:57:44: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././AdditiveAlgebra.lean:71:5: unused variable `hβ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././AdditiveAlgebra.lean:122:0: 'MiklosPost.AdditiveAlgebra.commuting_map_eq_action' does not depend on any axioms
+info: ././././AdditiveAlgebra.lean:123:0: 'MiklosPost.AdditiveAlgebra.commuting_map_is_action' does not depend on any axioms
+info: ././././AdditiveAlgebra.lean:124:0: 'MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveAlgebra.lean:125:0: 'MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveAlgebra.lean:126:0: 'MiklosPost.AdditiveAlgebra.deck_count_identity' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveAlgebra.lean:127:0: 'MiklosPost.AdditiveAlgebra.projected_translation_identity' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveAlgebra.lean:128:0: 'MiklosPost.AdditiveAlgebra.additive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveAlgebra.lean:129:0: 'MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period' depends on axioms: [propext, Quot.sound]
+⚠ [2806/2811] Replayed AdditivePeriod
+warning: ././././AdditivePeriod.lean:53:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././AdditivePeriod.lean:69:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././AdditivePeriod.lean:82:5: unused variable `hk₁`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././AdditivePeriod.lean:238:0: 'MiklosPost.Additive.Config.exists_bounded_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditivePeriod.lean:239:0: 'MiklosPost.Additive.Config.exists_short_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2807/2811] Replayed AdditiveLift
+info: ././././AdditiveLift.lean:50:0: 'MiklosPost.Additive.liftConfig' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveLift.lean:84:0: 'MiklosPost.Additive.integer_additive_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveLift.lean:85:0: 'MiklosPost.Additive.liftConfig_deck' depends on axioms: [propext, Quot.sound]
+info: ././././AdditiveLift.lean:86:0: 'MiklosPost.Additive.additive_gcd_iff' depends on axioms: [propext]
+info: ././././AdditiveLift.lean:87:0: 'MiklosPost.Additive.nat_coprime_projection_surjective' depends on axioms: [propext, Quot.sound]
+ℹ [2808/2811] Replayed AdditiveSeeded
+info: ././././AdditiveSeeded.lean:55:0: 'MiklosPost.additive_seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AdditiveSeeded.lean:56:0: 'MiklosPost.additive_published_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2809/2811] Replayed GeneralSeeded
+info: ././././GeneralSeeded.lean:84:0: 'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralSeeded.lean:85:0: 'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralSeeded.lean:86:0: 'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GeneralSeeded.lean:87:0: 'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2810/2811] Replayed PaperStatementAudit
+info: ././././PaperStatementAudit.lean:87:0: PaperStatementAudit.original_integer_recurrence (a b c : ℕ) (ha : 0 < a) (hab : a < b) (hbc : b < c)
+  (hg : (a.gcd b).gcd c = 1) (w : ℤ → Bool)
+  (rule : ∀ (n : ℤ), 0 ≤ n → (w n = false ↔ w (n - ↑a) = true ∧ w (n - ↑b) = true ∧ w (n - ↑c) = true)) :
+  ∃ p,
+    0 < p ∧
+      p < c ^ 2 ∧
+        (∃ N, ∀ (n : ℕ), N ≤ n → w (↑n + ↑p) = w ↑n) ∧
+          ∀ (q : ℕ), 0 < q → (∃ N, ∀ (n : ℕ), N ≤ n → w (↑n + ↑q) = w ↑n) → p ≤ q
+info: ././././PaperStatementAudit.lean:88:0: PaperStatementAudit.every_seed_has_original_recurrence (a b c : ℕ) (ha : 0 < a) (hab : a < b) (hbc : b < c)
+  (S : Fin c → Bool) :
+  ∃ w,
+    (∀ (i : Fin c), w (↑↑i - ↑c) = S i) ∧
+      ∀ (n : ℤ), 0 ≤ n → (w n = false ↔ w (n - ↑a) = true ∧ w (n - ↑b) = true ∧ w (n - ↑c) = true)
+info: ././././PaperStatementAudit.lean:89:0: 'PaperStatementAudit.original_integer_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PaperStatementAudit.lean:90:0: 'PaperStatementAudit.every_seed_has_original_recurrence' depends on axioms: [propext, Quot.sound]
+info: ././././PaperStatementAudit.lean:91:0: 'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PaperStatementAudit.lean:92:0: 'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2811/2811] Built MismatchSolution
+Build completed successfully.
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, MiklosPostOriginal.quadratic_period, MiklosPostOriginal.every_seed_realized, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from MismatchSolution
+uncaught exception: Challenge and solution theorem statement do not match: 'MiklosPostOriginal.quadratic_period'

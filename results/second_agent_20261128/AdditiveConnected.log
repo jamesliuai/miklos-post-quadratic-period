@@ -1,0 +1,2 @@
+'MiklosPost.Additive.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.Additive.Config.snake_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]

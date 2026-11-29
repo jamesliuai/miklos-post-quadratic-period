@@ -1,0 +1,9 @@
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/AdditiveLocal.lean:219:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/AdditiveLocal.lean:224:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MiklosPost.Additive.Config.S_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.Additive.Config.T_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.Additive.Config.forbidden_forward' depends on axioms: [propext]
+'MiklosPost.Additive.Config.snake_right_iff' depends on axioms: [propext, Quot.sound]
+'MiklosPost.Additive.Config.S_T_commute' depends on axioms: [propext, Classical.choice, Quot.sound]

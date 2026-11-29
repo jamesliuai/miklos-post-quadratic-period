@@ -1,0 +1,3 @@
+'MiklosPost.ExactCover.unit_sum_four_antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.ExactCover.four_mul_lt_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.ExactCover.twice_product_lt_square' depends on axioms: [propext, Classical.choice, Quot.sound]

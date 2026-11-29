@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MismatchSolution",
+  "theorem_names": [
+    "MiklosPostOriginal.quadratic_period",
+    "MiklosPostOriginal.every_seed_realized"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

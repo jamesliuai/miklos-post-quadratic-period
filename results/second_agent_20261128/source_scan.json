@@ -1,0 +1,5 @@
+{
+  "pattern": "\\b(sorry|admit|axiom|unsafe|native_decide|implemented_by|extern|run_tac|elab|macro)\\b|set_option\\s+(?:debug|kernel|trace)",
+  "matches": [],
+  "error_logs": []
+}

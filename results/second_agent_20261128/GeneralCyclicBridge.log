@@ -1,0 +1,5 @@
+'MiklosPost.GeneralCyclicBridge.cyclicConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralCyclicBridge.cyclicConfig_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralCyclicBridge.word_translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralCyclicBridge.translation_period_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "completed_at_utc": "2026-11-29T00:21:18.396221+00:00",
+  "auditor": "cyclic_theory subagent, independent of the original statement and final assembly authors",
+  "scope": "Exact original statement equivalence, mathematical proofchain audit, independent direct final module compilation, independent expanded-statement typecheck, standard-axiom dependency audit, proof-source scan",
+  "source_paper": "https://arxiv.org/html/2312.02426v1",
+  "paper_sections": [
+    "Definition 2",
+    "Definition 3",
+    "Conjecture 4"
+  ],
+  "result": "Original Conjecture 4 proved; no counterexample",
+  "final_theorems": {
+    "MiklosPost.conjecture4_proved": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "MiklosPost.published_conjecture4_proved": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "expanded_statement_audit": {
+    "source": "results/IndependentConjectureAudit.lean",
+    "sha256": "8ce7d597d6196d12563566f85ac882e5639f1f4d07909b37ec506733375a9c9d",
+    "command": [
+      "sh",
+      "scripts/lean.sh",
+      "env",
+      "lean",
+      "results/IndependentConjectureAudit.lean"
+    ],
+    "exit_code": 0,
+    "compiler_output": "'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "direct_final_compilation": {
+    "command": [
+      "sh",
+      "scripts/lean.sh",
+      "env",
+      "lean",
+      "GeneralSeeded.lean"
+    ],
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "statement_checks": {
+    "positive_ordered_triple": true,
+    "whole_set_gcd_not_pairwise": true,
+    "all_c_bit_seeds": true,
+    "original_nonnegative_heap_indices": true,
+    "no_preperiod_restriction": true,
+    "least_positive_eventual_period": true,
+    "strict_less_than_c_squared": true,
+    "no_additive_premise_in_final_theorem": true,
+    "no_computational_search_premise": true,
+    "all_generic_structural_hypotheses_discharged": true
+  },
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "lean_toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "mathlib_tracked_modifications": false,
+  "source_files": {
+    "QuadraticPeriod.lean": {
+      "sha256": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+      "forbidden_code_scan": "passed"
+    },
+    "ExactCover.lean": {
+      "sha256": "8df9025d06baed21c0a0d34cca6b5b4a854b0e7bbc3800c8d0667335276196ab",
+      "forbidden_code_scan": "passed"
+    },
+    "SeedBridge.lean": {
+      "sha256": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditiveLocal.lean": {
+      "sha256": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditiveConnected.lean": {
+      "sha256": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditiveAlgebra.lean": {
+      "sha256": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditivePeriod.lean": {
+      "sha256": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditiveLift.lean": {
+      "sha256": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+      "forbidden_code_scan": "passed"
+    },
+    "AdditiveSeeded.lean": {
+      "sha256": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralConnected.lean": {
+      "sha256": "0be49c2a8e113b4ba2a1b39b53593cd5a35f3cf5e51adecd531bdd99a8b4015e",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralFinite.lean": {
+      "sha256": "e5386cb087eb3768aa3de3605abbc28af1763a6578368eecec63912685f623f9",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralLocal.lean": {
+      "sha256": "618d01a3176688cc6899c1775f4ff32c32fdee35c03956d78ad948a05d02791c",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralCyclicBridge.lean": {
+      "sha256": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralCommutation.lean": {
+      "sha256": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralSnakeProduct.lean": {
+      "sha256": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralBounds.lean": {
+      "sha256": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralStructure.lean": {
+      "sha256": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+      "forbidden_code_scan": "passed"
+    },
+    "GeneralSeeded.lean": {
+      "sha256": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+      "forbidden_code_scan": "passed"
+    }
+  },
+  "audit_limit": "Direct final and expanded-statement compilations use built dependency objects. The separate scripts/verify_all.py runner rebuilds all listed local sources and records that complete rebuild in results/formal_verification.json. The equivalence auditor authored GeneralLocal; its geometry and human commutation proof were separately audited by the perturbation_search and sat_search agents.",
+  "fresh_full_rebuild": {
+    "status": "passed",
+    "report": "results/formal_verification.json",
+    "report_sha256": "81ea2ef687de8b8caf1e43147cbc4aed789b4f9b465f9bbb84bf5498667b0533",
+    "module_source_hashes_match_independent_audit": true,
+    "modules": 18,
+    "final_exact_statement_typecheck": "passed"
+  },
+  "lake_package_build": {
+    "report": "results/lake_build.json",
+    "report_sha256": "b63a38c5e30767262c9986965139f04b45efd6ba3d686438b4fdabb8d51ffd6f",
+    "status": "passed"
+  }
+}

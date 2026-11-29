@@ -1,0 +1,6 @@
+'MiklosPost.GeneralBounds.positive_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralBounds.losing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralBounds.V_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralBounds.W_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralBounds.U_ne_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralBounds.U_order_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]

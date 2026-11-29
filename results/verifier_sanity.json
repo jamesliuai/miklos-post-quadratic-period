@@ -1,0 +1,15 @@
+[
+  {
+    "word_length": 7,
+    "least_period": 7,
+    "counterexample": false
+  },
+  {
+    "word_length": 21,
+    "least_period": 7,
+    "counterexample": false
+  },
+  {
+    "invalid_word_rejected": "Recurrence fails at index 0"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "comparator": {
+    "commit": "97ef939c9fe3f8abf93e4adb654517476da7a66f",
+    "origin": "https://github.com/leanprover/comparator.git",
+    "tracked_changes": "M lake-manifest.json\n M lakefile.toml\n M lean-toolchain",
+    "source_diff": "diff --git a/lake-manifest.json b/lake-manifest.json\nindex 88a4f7e..b40f6e3 100644\n--- a/lake-manifest.json\n+++ b/lake-manifest.json\n@@ -1,25 +1,19 @@\n {\"version\": \"1.1.0\",\n  \"packagesDir\": \".lake/packages\",\n  \"packages\":\n- [{\"url\": \"https://github.com/leanprover/lean4export\",\n-   \"type\": \"git\",\n-   \"subDir\": null,\n+ [{\"type\": \"path\",\n    \"scope\": \"leanprover\",\n-   \"rev\": \"f7f95b22c1bff79cfbec7f32c13ced73a1b4fdcd\",\n    \"name\": \"lean4export\",\n    \"manifestFile\": \"lake-manifest.json\",\n-   \"inputRev\": \"v4.24.0\",\n    \"inherited\": false,\n+   \"dir\": \"./../lean4export\",\n    \"configFile\": \"lakefile.toml\"},\n-  {\"url\": \"https://github.com/leanprover/lean4checker\",\n-   \"type\": \"git\",\n-   \"subDir\": null,\n+  {\"type\": \"path\",\n    \"scope\": \"leanprover\",\n-   \"rev\": \"da26eb05e9959402afcb9bd6dfe5dc4f700f70d6\",\n    \"name\": \"lean4checker\",\n    \"manifestFile\": \"lake-manifest.json\",\n-   \"inputRev\": \"v4.24.0\",\n    \"inherited\": false,\n+   \"dir\": \"./../lean4checker\",\n    \"configFile\": \"lakefile.toml\"}],\n  \"name\": \"Comparator\",\n  \"lakeDir\": \".lake\"}\ndiff --git a/lakefile.toml b/lakefile.toml\nindex c71683c..47a4676 100644\n--- a/lakefile.toml\n+++ b/lakefile.toml\n@@ -12,9 +12,9 @@ root = \"Main\"\n [[require]]\n scope = \"leanprover\"\n name = \"lean4checker\"\n-rev = \"v4.24.0\"\n+path = \"../lean4checker\"\n \n [[require]]\n scope = \"leanprover\"\n name = \"lean4export\"\n-rev = \"v4.24.0\"\n+path = \"../lean4export\"\ndiff --git a/lean-toolchain b/lean-toolchain\nindex c00a535..7aca1d8 100644\n--- a/lean-toolchain\n+++ b/lean-toolchain\n@@ -1 +1 @@\n-leanprover/lean4:v4.24.0\n+leanprover/lean4:v4.19.0",
+    "algorithm_source_unchanged": true,
+    "binary_sha256": "0b5c9e43266d89d4f84669b9180ec6363104f8d4d7161625f61bdd1886b8b547",
+    "execution": "Native executable; exact link command in native_link.json; added -Wl,-no_data_const for macOS compatibility."
+  },
+  "lean4export": {
+    "commit": "bae5a4a9c1cddec1fd97a82907cb5be9da884b2d",
+    "origin": "https://github.com/leanprover/lean4export.git",
+    "tracked_changes": "",
+    "source_diff": ""
+  },
+  "lean4checker": {
+    "commit": "e11f65c651edd58d68ba260015d2bfde5102cd7f",
+    "origin": "https://github.com/leanprover/lean4checker.git",
+    "tracked_changes": "",
+    "source_diff": ""
+  },
+  "nanoda": {
+    "commit": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "origin": "https://github.com/ammkrn/nanoda_lib.git",
+    "tracked_changes": "",
+    "source_diff": "",
+    "binary_sha256": "59cc7aa3d824602604f840813d2504348ee39ddb3318e9083a5ac2069743d228"
+  },
+  "platform": {
+    "system": "Darwin arm64",
+    "sandbox": "macOS sandbox-exec; custom fail-closed Landrun-interface adapter",
+    "linux_landrun_used": false,
+    "fake_landrun_used": false,
+    "proof_source_modified": false
+  },
+  "adapter_hashes": {
+    "landrun": "1097176eff8e5103178016d3a477a55bdb99c4f0833dd02532d331872269d8fc",
+    "lean4export": "0d00d43403c15b2e3e5f52afd02842b10579d70d14ef6bcbf957b3f58ba2b08c"
+  }
+}

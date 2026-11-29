@@ -1,0 +1,608 @@
+{
+  "status": "passed",
+  "fresh_modules": 18,
+  "source_scan": {
+    "QuadraticPeriod": {
+      "sha256": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+      "source_scan": "passed"
+    },
+    "ExactCover": {
+      "sha256": "8df9025d06baed21c0a0d34cca6b5b4a854b0e7bbc3800c8d0667335276196ab",
+      "source_scan": "passed"
+    },
+    "SeedBridge": {
+      "sha256": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+      "source_scan": "passed"
+    },
+    "AdditiveLocal": {
+      "sha256": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+      "source_scan": "passed"
+    },
+    "AdditiveConnected": {
+      "sha256": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+      "source_scan": "passed"
+    },
+    "AdditiveAlgebra": {
+      "sha256": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+      "source_scan": "passed"
+    },
+    "AdditivePeriod": {
+      "sha256": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+      "source_scan": "passed"
+    },
+    "AdditiveLift": {
+      "sha256": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+      "source_scan": "passed"
+    },
+    "AdditiveSeeded": {
+      "sha256": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+      "source_scan": "passed"
+    },
+    "GeneralConnected": {
+      "sha256": "0be49c2a8e113b4ba2a1b39b53593cd5a35f3cf5e51adecd531bdd99a8b4015e",
+      "source_scan": "passed"
+    },
+    "GeneralFinite": {
+      "sha256": "e5386cb087eb3768aa3de3605abbc28af1763a6578368eecec63912685f623f9",
+      "source_scan": "passed"
+    },
+    "GeneralLocal": {
+      "sha256": "618d01a3176688cc6899c1775f4ff32c32fdee35c03956d78ad948a05d02791c",
+      "source_scan": "passed"
+    },
+    "GeneralCyclicBridge": {
+      "sha256": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+      "source_scan": "passed"
+    },
+    "GeneralCommutation": {
+      "sha256": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+      "source_scan": "passed"
+    },
+    "GeneralSnakeProduct": {
+      "sha256": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+      "source_scan": "passed"
+    },
+    "GeneralBounds": {
+      "sha256": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428",
+      "source_scan": "passed"
+    },
+    "GeneralStructure": {
+      "sha256": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+      "source_scan": "passed"
+    },
+    "GeneralSeeded": {
+      "sha256": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+      "source_scan": "passed"
+    }
+  },
+  "axioms": {
+    "MiklosPost.play_valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.valid_eq_play": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.conjecture4_iff_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.refute_of_periodic_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.cyclic_valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.refute_of_cyclic_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.conjecture4_iff_published": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.ExactCover.unit_sum_four_antipodal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.ExactCover.four_mul_lt_square_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.ExactCover.twice_product_lt_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.valid_eventually_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.play_eventually_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.eventual_to_cyclic": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.cyclic_to_integer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.integer_period_to_eventual": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.conjecture4_iff_cyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.S_zpow_data": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.T_zpow_data": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.forbidden_forward": [
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.snake_right_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.S_T_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.invariant_label_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.snake_transitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.deck_count_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.projected_translation_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.additive_numeric_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.exists_bounded_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.Config.exists_short_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.liftConfig": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.integer_additive_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.liftConfig_deck": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.Additive.additive_gcd_iff": [
+      "propext"
+    ],
+    "MiklosPost.Additive.nat_coprime_projection_surjective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.additive_seeded_period_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.additive_published_period_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.extension_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.invariant_label_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.nat_gcd_three_projection_surjective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.zmod_generation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralFinite.pair_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralFinite.stable_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralFinite.uniform_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.no_both_back": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.badUV_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.badUV_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralCyclicBridge.cyclicConfig": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralCyclicBridge.cyclicConfig_generation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralCyclicBridge.word_translation_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralCyclicBridge.translation_period_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.snake_label_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.uniform_global": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.all_w_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.badUV_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.uv_flags_of_not_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.all_flags_of_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.card_eq_product_orders": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.mixed_relation_splits": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.invariant_zpow": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.positive_step_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.losing_card_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.V_order_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.W_order_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.U_ne_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralBounds.U_order_ge_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.crossFlags_transitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.GeneralConnected.Config.snake_card_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.nonadditive_least_period_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.seeded_period_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.conjecture4_proved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MiklosPost.published_conjecture4_proved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PaperStatementAudit.original_integer_recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PaperStatementAudit.every_seed_has_original_recurrence": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "packages": {
+    "mathlib": {
+      "revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "tracked_tree_clean": true
+    },
+    "plausible": {
+      "revision": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "tracked_tree_clean": true
+    },
+    "LeanSearchClient": {
+      "revision": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "tracked_tree_clean": true
+    },
+    "importGraph": {
+      "revision": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "tracked_tree_clean": true
+    },
+    "proofwidgets": {
+      "revision": "c4919189477c3221e6a204008998b0d724f49904",
+      "tracked_tree_clean": true
+    },
+    "aesop": {
+      "revision": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "tracked_tree_clean": true
+    },
+    "Qq": {
+      "revision": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "tracked_tree_clean": true
+    },
+    "batteries": {
+      "revision": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "tracked_tree_clean": true
+    },
+    "Cli": {
+      "revision": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "tracked_tree_clean": true
+    }
+  },
+  "resolved_imports": {
+    "QuadraticPeriod": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/Nat/Find.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/Nat/GCD/Basic.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean"
+    ],
+    "ExactCover": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/Complex/Basic.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean"
+    ],
+    "SeedBridge": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/QuadraticPeriod.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/Fintype/Pigeonhole.olean"
+    ],
+    "AdditiveLocal": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean"
+    ],
+    "AdditiveConnected": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveLocal.olean"
+    ],
+    "AdditiveAlgebra": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean"
+    ],
+    "AdditivePeriod": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveConnected.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveAlgebra.olean"
+    ],
+    "AdditiveLift": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/QuadraticPeriod.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveLocal.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditivePeriod.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean"
+    ],
+    "AdditiveSeeded": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/SeedBridge.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveLift.olean"
+    ],
+    "GeneralConnected": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean"
+    ],
+    "GeneralFinite": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean"
+    ],
+    "GeneralLocal": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralConnected.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralFinite.olean"
+    ],
+    "GeneralCyclicBridge": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/SeedBridge.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralConnected.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean"
+    ],
+    "GeneralCommutation": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralLocal.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralFinite.olean"
+    ],
+    "GeneralSnakeProduct": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/GroupTheory/OrderOfElement.olean"
+    ],
+    "GeneralBounds": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralLocal.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/QuadraticPeriod.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean/Mathlib/GroupTheory/OrderOfElement.olean"
+    ],
+    "GeneralStructure": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralCommutation.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralSnakeProduct.olean"
+    ],
+    "GeneralSeeded": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralStructure.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralCyclicBridge.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralBounds.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveSeeded.olean"
+    ],
+    "PaperStatementAudit": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean/Init.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralSeeded.olean"
+    ]
+  },
+  "independent_statement": {
+    "source_sha256": "4413837b1a99aefed1d0c0753b02404e659351c59af8be41a0b223a87aeb7a4d",
+    "command": [
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+      "--trust=0",
+      "-o",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/PaperStatementAudit.olean",
+      "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/PaperStatementAudit.lean"
+    ],
+    "exit_code": 0,
+    "output": "PaperStatementAudit.original_integer_recurrence (a b c : \u2115) (ha : 0 < a) (hab : a < b) (hbc : b < c)\n  (hg : (a.gcd b).gcd c = 1) (w : \u2124 \u2192 Bool)\n  (rule : \u2200 (n : \u2124), 0 \u2264 n \u2192 (w n = false \u2194 w (n - \u2191a) = true \u2227 w (n - \u2191b) = true \u2227 w (n - \u2191c) = true)) :\n  \u2203 p,\n    0 < p \u2227\n      p < c ^ 2 \u2227\n        (\u2203 N, \u2200 (n : \u2115), N \u2264 n \u2192 w (\u2191n + \u2191p) = w \u2191n) \u2227\n          \u2200 (q : \u2115), 0 < q \u2192 (\u2203 N, \u2200 (n : \u2115), N \u2264 n \u2192 w (\u2191n + \u2191q) = w \u2191n) \u2192 p \u2264 q\nPaperStatementAudit.every_seed_has_original_recurrence (a b c : \u2115) (ha : 0 < a) (hab : a < b) (hbc : b < c)\n  (S : Fin c \u2192 Bool) :\n  \u2203 w,\n    (\u2200 (i : Fin c), w (\u2191\u2191i - \u2191c) = S i) \u2227\n      \u2200 (n : \u2124), 0 \u2264 n \u2192 (w n = false \u2194 w (n - \u2191a) = true \u2227 w (n - \u2191b) = true \u2227 w (n - \u2191c) = true)\n'PaperStatementAudit.original_integer_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PaperStatementAudit.every_seed_has_original_recurrence' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "elapsed_seconds": 16.945984958001645
+  },
+  "fresh_project_imports_confirmed": true,
+  "paper_pdf_sha256": "d39e31b831bf1c9b847a494deceb3fa3e6be90546554a6f9f154222e6c8694fc"
+}

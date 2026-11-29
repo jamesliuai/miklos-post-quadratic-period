@@ -1,0 +1,4 @@
+'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]

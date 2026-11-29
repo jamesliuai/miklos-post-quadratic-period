@@ -1,0 +1,46 @@
+Try this: abel_nf
+Try this: abel_nf
+Try this: abel_nf
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:124:64: warning: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:126:62: warning: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:127:62: warning: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:124:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:124:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:124:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:126:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:126:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:126:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:127:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:127:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:127:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:416:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:420:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:427:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:437:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:442:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:453:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:469:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralLocal.lean:487:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MiklosPost.GeneralConnected.Config.no_both_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.badUV_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.badUV_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

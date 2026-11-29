@@ -1,0 +1,15 @@
+{
+  "challenge_sha256": "56f2d7f0c5284a6fbcfca407228b7de9c9e097d96e482224bf59801f8907ea84",
+  "solution_sha256": "109bf4a2b6ff05edf96c6492ba000b5d62966426a00937df663e0b83701c155d",
+  "same_normalized_statement_text": true,
+  "statement_names": [
+    "quadratic_period",
+    "every_seed_realized"
+  ],
+  "challenge_imports": [
+    "Mathlib.Data.Nat.GCD.Basic"
+  ],
+  "solution_imports": [
+    "PaperStatementAudit"
+  ]
+}

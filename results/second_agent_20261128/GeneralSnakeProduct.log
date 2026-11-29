@@ -1,0 +1,16 @@
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralSnakeProduct.lean:19:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/GeneralSnakeProduct.lean:22:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+Try this: abel_nf
+'MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MiklosPost.GeneralSnakeProduct.card_eq_product_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralSnakeProduct.mixed_relation_splits' depends on axioms: [propext, Quot.sound]
+'MiklosPost.GeneralSnakeProduct.invariant_zpow' depends on axioms: [propext, Quot.sound]
+'MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one' depends on axioms: [propext, Quot.sound]
+'MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

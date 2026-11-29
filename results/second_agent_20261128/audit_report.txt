@@ -1,0 +1,202 @@
+Independent second-agent audit — 2026-11-28 (America/Los_Angeles)
+
+VERDICT: PASS for the intended original Conjecture 4.
+
+I independently read the primary paper and the complete 17-module local
+dependency closure of GeneralSeeded.lean. I found no missing mathematical
+hypothesis or proof gap. I rebuilt those 3,603 lines from source in an isolated
+output directory, authored and checked a separate integer-index statement
+bridge, and reviewed the Comparator challenge statements. Original proof
+sources were read-only and their before/after SHA-256 hashes agree.
+
+This verdict interprets the conjecture through recurrence (1), its stated
+seed convention, and positive period lengths. The paper's equation (3) has
+an actual indexing typo; a claim of agreement with its literally printed
+malformed map would be inaccurate. Details follow.
+
+ORIGINAL STATEMENT AND THE INDEXING TYPO
+
+The primary source is Miklós–Post, arXiv:2312.02426v1:
+https://arxiv.org/html/2312.02426v1
+Version identification: https://arxiv.org/abs/2312.02426v1
+Read directly on 2026-11-28; no previous audit verdict was used.
+
+Conjecture 4 concerns positive ordered triples a<b<c with joint gcd one,
+every c-bit seed, and least eventual period strictly below c². Definitions
+2–3 supply the eventual-period and negative-heap seed conventions.
+Recurrence (1) makes a position losing exactly when all three predecessors
+are winning. This is precisely Boolean NAND for the winning indicator.
+
+Equation (2) numbers the state coordinates v_1 through v_α. Equation (3)
+omits retained coordinate v_α and references v_(α−x), which becomes the
+undefined v_0 for x=α. The recurrence-consistent one-based update is
+
+  (v_2, ..., v_α, 1 − min { v_(α+1−x) : x in A }).
+
+The Lean code implements recurrence (1) and this corrected update. In
+zero-based seed coordinates, move x reads coordinate c−x. Therefore the
+typo does not change the intended conjecture being proved, but literal
+equivalence to the malformed display is not meaningful.
+
+FORMAL STATEMENT COVERAGE
+
+QuadraticPeriod.lean:13–30 defines positive ordered moves, unrestricted
+Fin c → Bool seeds, and the NAND recursion after the prefix. Original
+heap n is represented by stored index n+c. Subtraction is only evaluated
+in the recursion when n≥c, so natural subtraction cannot silently clamp
+any predecessor that should be negative in the stored representation.
+
+play_seed, play_valid, and valid_eq_play establish that every seed is
+realized, that the recursion holds, and that it determines the sequence.
+EventuallyPeriodic at line 58 requires p>0. LeastEventuallyPeriodic at
+line 61 minimizes over all positive eventual periods, including periods
+whose onset differs. The strict inequality is p<c², not p≤c². Removing
+the seed prefix preserves the same period set; it does not assert that
+the seed or the entire generated word is periodic from index zero.
+
+GeneralSeeded.lean:67–82 supplies the result with only Moves, joint gcd
+one, and the arbitrary seed as inputs. The additive hypothesis c=a+b is
+used only inside one case of an exhaustive case split. There is no
+pairwise-coprimality, preperiod, seed-pattern, or large-period premise
+left on the final theorem.
+
+I authored IndependentStatement.lean independently, before inspecting
+the parent's PaperStatementAudit implementation. Its main statement is
+for w : Int → Bool satisfying the direct NAND equality at every integer
+n≥0, with an explicitly expanded positive least eventual-period result.
+It does not state the claim using Conjecture4, PublishedConjecture4,
+paperPlay, or the project's period predicates. signedPlay_seed proves
+that coordinate i realizes heap i−c, and signedPlay_recurrence proves
+the recurrence for every seed. all_seeds_bound combines these. The
+checked bridge also proves period transfer in both directions directly.
+Thus the integer recurrence hypothesis is not vacuous for any seed.
+
+MATHEMATICAL REDUCTIONS REVIEWED
+
+1. SeedBridge derives eventual periodicity by repetition of full c-bit
+windows. It then samples a tail beyond the recurrence boundary and
+proves both cyclic validity and exact equality with that tail. Cyclic
+and integer lifts therefore do not discard any arbitrary-seed case.
+
+2. GeneralCyclicBridge defines L as the false bits of the actual sampled
+word on ZMod p and proves its NOR rule. A nonzero translation preserving
+L would provide a positive eventual period δ.val<p of the original
+word. This contradicts minimality; translation rigidity is a proved
+consequence, not an additional primitivity assumption.
+
+3. GeneralConnected proves geometric label connectivity from the local
+NOR rule. Bézout with gcd(gcd(a,b),c)=1 then supplies generation of the
+entire cyclic group. It does not assume gcd(a,b)=1 in the nonadditive
+case. GeneralLocal constructs actual permutations of losing residues:
+injectivity follows from independence, and finiteness gives surjectivity.
+
+4. The delicate commutation argument is discharged. Finite sum balance
+controls Boolean branch changes; a bad mixed square propagates a wholly
+forward third-snake orbit. Connectivity spreads that property to all
+losing points, making the corresponding pair sum a period of the whole
+word. In the assumed counterexample regime p≥c², c≥3 implies p>2c,
+so every positive pair sum is nonzero modulo p. Primitive rigidity
+therefore excludes bad squares and proves all six cross-flag invariances.
+
+5. GeneralSnakeProduct does not assume independent snake orders. Under
+the proved cross invariances, any mixed relation makes each pure factor
+preserve all step labels. Its displacement is constant by transitivity,
+and translation rigidity makes that factor the identity. The resulting
+rectangular stabilizer gives K=L0*L1*L2 for the number K of losing residues.
+
+6. GeneralBounds proves 2K≤p by disjointness of losing points and their
+translate by a. Positive V/W integer steps give p≤L1(a+c) and p≤L2(b+c)
+by summing a complete orbit and using positive divisibility by p. In the
+nonadditive counterexample regime U has no fixed point, hence L0≥2.
+Consequently 4L1L2≤p and p²≤L1L2(a+c)(b+c), yielding
+4p≤(a+c)(b+c)<4c². This contradicts p≥c². All finite-group, positivity,
+nonzero-cast, and nonempty-losing-set premises are discharged.
+
+7. The additive case is separate and complete. AdditiveLocal and
+AdditiveConnected prove commuting lattice snakes and transitivity on
+all losing lattice sites. The actual deck translation (b,−a) is an
+element of this action, with exponents of the required opposite signs.
+The deck relation forces fixed displacements of suitable positive
+iterates. The projected positive translation σ satisfies
+3σ≤(a+2b)(2a+b) and 4σ≤3(a+b)², hence σ<(a+b)². The coprime projection
+is onto, so this is a period of the whole integer word. SeedBridge then
+returns it to the original tail, and the least period is no larger.
+
+FRESH CHECKING AND AXIOMS
+
+The audit rebuilt the 17 local modules required by GeneralSeeded from
+source, in dependency order, into results/second_agent_20261128/build/.
+The existing project .lake/build/lib/lean directory was explicitly
+excluded from LEAN_PATH. Upstream library oleans were reused. All 17
+compiler exits were zero; total module compile time was 59.512 seconds.
+The independently authored statement file also compiled with exit zero.
+
+Final theorem axiom lists:
+  MiklosPost.conjecture4_proved:
+    [propext, Classical.choice, Quot.sound]
+  MiklosPost.published_conjecture4_proved:
+    [propext, Classical.choice, Quot.sound]
+  IndependentSecondAgent.all_seeds_bound:
+    [propext, Classical.choice, Quot.sound]
+
+There is no sorryAx or custom axiom in these transitive dependency lists.
+A separate top-level source scan found no sorry, admit, axiom, unsafe,
+native_decide, implemented_by, extern, run_tac, elab, or macro token.
+The audit does not rely on SAT searches, empirical period tests, or
+previous build reports as a substitute for these proof checks.
+
+Lean: 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release.
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b.
+Mathlib git status was clean.
+
+Relevant SHA-256 hashes:
+  QuadraticPeriod.lean:
+    a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6
+  GeneralSeeded.lean:
+    328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772
+  IndependentStatement.lean:
+    efcdac0a7c8035a64b415014c6157c62a8fbb15e4d83d7fc0e8fa48d9957680e
+  Lean executable:
+    5c1fe58db7d10b1cd0ddff1a1cbc49db2396fff9c6c983cc3b49f1c5c1ae241b
+
+The complete source hashes, configuration hashes, exact compiler commands,
+search path, timestamps, and per-module results are in fresh_check.json.
+Statement evidence is in statement_check.json and IndependentStatement.log.
+audit.json summarizes this verdict in machine-readable form.
+
+Reproduction from the workspace root:
+  python3 results/second_agent_20261128/fresh_check.py
+  python3 results/second_agent_20261128/check_statement.py
+
+COMPARATOR STATEMENT REVIEW (SEPARATELY REQUESTED)
+
+I read results/comparator_20261128/project/Challenge.lean, Solution.lean,
+and PaperStatementAudit.lean. The two challenge declarations and solution
+declarations are textually identical after whitespace normalization.
+Challenge imports only Mathlib.Data.Nat.GCD.Basic. The recurrence is an
+iff on Bool values, so it is equivalent to the full NAND equality rather
+than only one implication. quadratic_period expands positivity, strict
+bound, eventual equality, and minimality. every_seed_realized covers
+every seed on exactly −c,…,−1. Their conjunction covers the conjecture.
+The challenge sorry terms are designated holes, not accepted proofs.
+The solution supplies proofs using the separately reviewed bridge.
+
+Challenge SHA-256:
+  56f2d7f0c5284a6fbcfca407228b7de9c9e097d96e482224bf59801f8907ea84
+Solution SHA-256:
+  109bf4a2b6ff05edf96c6492ba000b5d62966426a00937df663e0b83701c155d
+Recorded in comparator_statement_review.json.
+
+This is a PASS of Comparator statement coverage. I did not execute or
+audit the Comparator sandbox in this agent; its result and macOS-versus-
+Linux isolation limitations must be reported separately by the parent.
+
+LIMITS OF THE VERDICT
+
+The usual trusted foundation remains: the installed Lean kernel/compiler,
+standard axioms, and imported upstream library artifacts. I did not
+reimplement the kernel or rebuild all upstream mathlib sources. This is
+an independent audit of the existing proof and an independently authored
+statement bridge, not an independently discovered second proof. Subject
+to that conventional formal-verification trust and the documented paper
+typo, no mathematical or statement-matching defect remains from this audit.

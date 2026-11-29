@@ -1,0 +1,12 @@
+reverse 3 assigned 33 zeros 6 conflict [] sumrange -1 4
+reverse 5 assigned 33 zeros 6 conflict [] sumrange -1 4
+reverse 10 assigned 33 zeros 6 conflict [] sumrange -1 4
+reverse 20 assigned 33 zeros 6 conflict [] sumrange -1 4
+zeros_near [(-1, 0, 0), (0, -1, 1), (0, 1, -1), (1, 0, 1), (1, 1, 0), (2, 1, 1)]
+reverse 30 assigned 33 zeros 6 conflict [] sumrange -1 4
+diamond 3 assigned 28 zeros 5 conflict [] sumrange 0 4
+diamond 5 assigned 28 zeros 5 conflict [] sumrange 0 4
+diamond 10 assigned 28 zeros 5 conflict [] sumrange 0 4
+diamond 20 assigned 28 zeros 5 conflict [] sumrange 0 4
+zeros_near [(0, 0, 0), (1, -1, 1), (1, 1, 0), (2, 0, 0), (2, 1, 1)]
+diamond 30 assigned 28 zeros 5 conflict [] sumrange 0 4

@@ -1,0 +1,22 @@
+Compiled QuadraticPeriod.lean
+Compiled ExactCover.lean
+Compiled SeedBridge.lean
+Compiled AdditiveLocal.lean
+Compiled AdditiveConnected.lean
+Compiled AdditiveAlgebra.lean
+Compiled AdditivePeriod.lean
+Compiled AdditiveLift.lean
+Compiled AdditiveSeeded.lean
+Compiled GeneralConnected.lean
+Compiled GeneralFinite.lean
+Compiled GeneralLocal.lean
+Compiled GeneralCyclicBridge.lean
+Compiled GeneralCommutation.lean
+Compiled GeneralSnakeProduct.lean
+Compiled GeneralBounds.lean
+Compiled GeneralStructure.lean
+Compiled GeneralSeeded.lean
+Verified results/sat_2_26_28_2862.json: least period 2862; counterexample=False
+Verified results/perturb_best_cycle.json: least period 24233; counterexample=False
+Verified results/additive_sharpness_t10.json: least period 3038; counterexample=False
+Verified both unrestricted conjecture statements with standard Lean axioms.

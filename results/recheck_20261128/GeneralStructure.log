@@ -1,0 +1,2 @@
+'MiklosPost.GeneralConnected.Config.crossFlags_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.GeneralConnected.Config.snake_card_product' depends on axioms: [propext, Classical.choice, Quot.sound]

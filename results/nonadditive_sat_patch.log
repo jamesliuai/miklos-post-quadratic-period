@@ -1,0 +1,12 @@
+R=4 mode=commute sat
+R=4 mode=reverse sat
+R=5 mode=commute sat
+R=5 mode=reverse sat
+R=6 mode=commute sat
+R=6 mode=reverse sat
+R=8 mode=commute sat
+R=8 mode=reverse sat
+R=10 mode=commute sat
+R=10 mode=reverse sat
+R=12 mode=commute sat
+R=12 mode=reverse sat

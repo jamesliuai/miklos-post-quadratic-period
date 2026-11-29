@@ -1,0 +1,12 @@
+mode=commute p=11 fixed1=1 sat sec=0.000998542 MODEL=results/nonadditive_sat_joint_commute_11.json
+mode=commute p=13 fixed1=1 sat sec=0.00129533 MODEL=results/nonadditive_sat_joint_commute_13.json
+mode=commute p=17 fixed1=1 sat sec=0.00159092 MODEL=results/nonadditive_sat_joint_commute_17.json
+mode=commute p=19 fixed1=1 sat sec=0.00219121 MODEL=results/nonadditive_sat_joint_commute_19.json
+mode=commute p=23 fixed1=1 sat sec=0.00260017 MODEL=results/nonadditive_sat_joint_commute_23.json
+mode=commute p=29 fixed1=1 sat sec=0.00259021 MODEL=results/nonadditive_sat_joint_commute_29.json
+mode=commute p=31 fixed1=1 sat sec=0.00320429 MODEL=results/nonadditive_sat_joint_commute_31.json
+mode=commute p=37 fixed1=1 sat sec=0.00443446 MODEL=results/nonadditive_sat_joint_commute_37.json
+mode=commute p=43 fixed1=1 sat sec=0.00796687 MODEL=results/nonadditive_sat_joint_commute_43.json
+mode=commute p=47 fixed1=1 sat sec=0.0190114 MODEL=results/nonadditive_sat_joint_commute_47.json
+mode=commute p=53 fixed1=1 sat sec=0.00871288 MODEL=results/nonadditive_sat_joint_commute_53.json
+mode=commute p=61 fixed1=1 sat sec=0.011817 MODEL=results/nonadditive_sat_joint_commute_61.json

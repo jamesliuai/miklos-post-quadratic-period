@@ -1,0 +1,121 @@
+RECHECK OF THE MIKLOS-POST QUADRATIC PERIOD CONJECTURE
+Date: 2026-11-28 (America/Los_Angeles)
+
+Verdict
+
+The local Lean development establishes Conjecture 4 of arXiv:2312.02426v1,
+under the usual trust assumptions of Lean's logic and implementation.
+No substantive formalization mismatch, missing mathematical hypothesis,
+or unproved obligation was found. This is a positive proof, not a conclusion
+drawn from the archived counterexample searches.
+
+Source comparison
+
+I read the original arXiv HTML and downloaded the original PDF, then visually
+inspected PDF pages 3, 4, 5, and 35. The relevant source is recurrence (1),
+Definitions 2 and 3, and Conjecture 4:
+https://arxiv.org/pdf/2312.02426
+https://arxiv.org/html/2312.02426v1#S7
+
+The target covers positive distinct moves a<b<c, gcd(a,b,c)=1, and every
+binary seed on -c,...,-1. Its conclusion bounds the least positive eventual
+period strictly by c^2. QuadraticPeriod.lean preserves all these quantifiers,
+the recurrence, and the bound. Bool represents exactly the two winning bits.
+
+The original paper contains a typographical error in its displayed
+state-vector update (3): with entries indexed v_1,...,v_alpha as in (2), the
+shift should retain v_alpha and the predecessor index should be alpha-x+1.
+The printed expression omits v_alpha and uses alpha-x, which can be zero.
+The formalization follows the unambiguous scalar recurrence (1) and the
+negative seed interval in Definition 3. It does not formalize the malformed
+display literally. Also, positivity of a period is implicit in the paper's
+terminology and examples; Lean makes it explicit. Neither issue changes
+the mathematical conjecture being proved.
+
+Formalization checks
+
+* Moves has exactly positivity and strict ordering, making c the maximum.
+* The gcd is gcd(gcd(a,b),c), not pairwise coprimality.
+* Seeds are arbitrary functions Fin c -> Bool; none are excluded.
+* The recurrence is Boolean NAND of the three earlier winning bits.
+* Natural subtraction is used only where every predecessor is nonnegative
+  in the seed-prefixed indexing. The independent check below instead uses
+  integer heap indices directly.
+* A period must be positive and hold beyond an existential threshold.
+  The threshold is unrestricted; pure periodicity is not assumed.
+* Leastness quantifies over every positive eventual period, not only divisors
+  of a supplied cycle length or periods below a search cutoff.
+* The conclusion is p<c^2, including exclusion of equality.
+* The final theorem splits into c=a+b and c!=a+b and proves both cases.
+* No exact-cover, density, commutation, transitivity, or primitive-cycle
+  assumption remains in the final theorem. Required intermediate properties
+  are derived, including primitivity from the actual least eventual period.
+
+New independent statement check
+
+PaperStatementAudit.lean was written for this recheck. Its theorem
+original_integer_recurrence uses w : Int -> Bool and states directly that
+for n>=0 a position is losing iff all three predecessor positions are
+winning. Its conclusion writes out positivity, strict bound, eventual
+equality, and minimality. The theorem statement uses none of the project's
+play, Valid, Conjecture4, or period definitions. It is proved from the
+existing result with an explicit checked conversion.
+
+every_seed_has_original_recurrence separately proves that every original
+c-bit seed has such an integer-indexed realization. Thus the independent
+statement's recurrence hypotheses do not exclude any seed and are not
+vacuous. Both new theorems compiled successfully against the fresh outputs.
+This is an independent statement bridge, not an independently implemented
+proof of the mathematical result or a second proof-assistant kernel.
+
+Proof and dependency verification
+
+All 18 original modules were rebuilt in dependency order into this audit's
+olean directory. The old project build directory was removed from LEAN_PATH;
+all project imports were checked to resolve to fresh outputs. The compiler
+was invoked with --trust=0. The rebuild completed successfully in 54.4 seconds.
+The Lean version was 4.19.0 (commit 6caaee842e94), and Mathlib was pinned to
+c44e0c8ee63ca166450922a373c7409c5d26b00b. All nine dependency repositories
+matched their pins and had no tracked modifications.
+
+Source scans found no sorry, admit, custom axiom declarations, native_decide,
+or custom unsafe elaborator machinery in the proof modules. The final
+theorems, together with the independently restated result, reported only:
+
+  propext, Classical.choice, Quot.sound
+
+In particular neither sorryAx nor Lean.ofReduceBool appears. The final
+declarations are MiklosPost.conjecture4_proved and
+MiklosPost.published_conjecture4_proved in GeneralSeeded.lean.
+
+I also reviewed the mathematical proof's main reductions and structural
+steps: eventual-tail extraction, losing-set connectivity, finite flag
+balance, propagation of bad squares to a short period, splitting of mixed
+stabilizers, positive displacement and density bounds, and the separate
+additive argument. The final formal assembly discharges these requirements.
+Historical audit sections describing an earlier additive-only stage do not
+describe the current final theorem. Computational search results are not
+trusted premises and were not used to justify this verdict.
+
+Reproduction from the project root
+
+  python3 results/recheck_20261128/audit_build.py
+  python3 results/recheck_20261128/audit_statement.py
+
+The two commands use the already installed pinned environment. They do not
+download dependencies. build.json contains every original compilation
+command, result, source hash, object hash, timing, and compiler output.
+checks.json records source scans, axiom reports, pinned dependencies,
+resolved import paths, and the independent statement compilation.
+
+Limits of the verdict
+
+This is a checked proof of the intended original Conjecture 4, with no
+remaining mathematical gap identified by this audit. Absolute "100%"
+certainty beyond all logical, implementation, hardware, and interpretation
+assumptions is not something this check can establish. The checks rely on
+Lean's kernel and standard axioms; I did not certify the compiler binary,
+rebuild all external libraries from source, or use a separately implemented
+kernel. This audit also does not establish publication acceptance, priority,
+or resolution of the other conjectures in the paper. Original proof sources
+were not changed; only the new audit artifacts were added.

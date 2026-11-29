@@ -1,0 +1,9 @@
+'MiklosPost.play_valid' depends on axioms: [propext, Quot.sound]
+'MiklosPost.valid_eq_play' depends on axioms: [propext, Quot.sound]
+'MiklosPost.conjecture4_iff_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.refute_of_periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.cyclic_valid' depends on axioms: [propext, Quot.sound]
+'MiklosPost.refute_of_cyclic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.conjecture4_iff_published' depends on axioms: [propext, Quot.sound]
+'MiklosPost.losing_cnf' does not depend on any axioms
+'MiklosPost.winning_to_losing' does not depend on any axioms

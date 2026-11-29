@@ -1,0 +1,281 @@
+{
+  "status": "passed",
+  "lean": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "lean_sha256": "5c1fe58db7d10b1cd0ddff1a1cbc49db2396fff9c6c983cc3b49f1c5c1ae241b",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean_path": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/Cli/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/batteries/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/Qq/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/aesop/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/importGraph/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.lake/packages/plausible/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/mathlib4/.lake/build/lib/lean:/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean",
+  "modules": {
+    "QuadraticPeriod": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/QuadraticPeriod.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/QuadraticPeriod.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 12.230984708003234,
+      "source_sha256": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6",
+      "source_unchanged": true,
+      "output": "'MiklosPost.play_valid' depends on axioms: [propext, Quot.sound]\n'MiklosPost.valid_eq_play' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_iff_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.refute_of_periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.cyclic_valid' depends on axioms: [propext, Quot.sound]\n'MiklosPost.refute_of_cyclic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.conjecture4_iff_published' depends on axioms: [propext, Quot.sound]\n'MiklosPost.losing_cnf' does not depend on any axioms\n'MiklosPost.winning_to_losing' does not depend on any axioms\n",
+      "olean_sha256": "178a7d97c7dfc2d1817f9828af4a3ba3a67c94315ab871c541872371abecc23a"
+    },
+    "ExactCover": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/ExactCover.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/ExactCover.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.9006631249794737,
+      "source_sha256": "8df9025d06baed21c0a0d34cca6b5b4a854b0e7bbc3800c8d0667335276196ab",
+      "source_unchanged": true,
+      "output": "'MiklosPost.ExactCover.unit_sum_four_antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.ExactCover.four_mul_lt_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.ExactCover.twice_product_lt_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "7e8ef83bcd3988493664c9498a6b811583903ae9d4fb9d1c66c9acfeb2d13980"
+    },
+    "SeedBridge": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/SeedBridge.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/SeedBridge.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.115859333978733,
+      "source_sha256": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+      "source_unchanged": true,
+      "output": "'MiklosPost.valid_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.play_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.eventual_to_cyclic' depends on axioms: [propext, Quot.sound]\n'MiklosPost.cyclic_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.integer_period_to_eventual' depends on axioms: [propext, Quot.sound]\n'MiklosPost.conjecture4_iff_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "dceb3ce4756f00cfe5dfe5642a65f427cbc63dfd488503e0a3705e377e8ea699"
+    },
+    "AdditiveLocal": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveLocal.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveLocal.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.1361820419842843,
+      "source_sha256": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+      "source_unchanged": true,
+      "output": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveLocal.lean:219:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveLocal.lean:224:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.Additive.Config.S_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.T_zpow_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.forbidden_forward' depends on axioms: [propext]\n'MiklosPost.Additive.Config.snake_right_iff' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.Config.S_T_commute' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "7fa8f67c464f0a922494cc7f99c9e00594e2d21136054f54faaaa4662e0cbeb5"
+    },
+    "AdditiveConnected": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveConnected.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveConnected.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.6484973749902565,
+      "source_sha256": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+      "source_unchanged": true,
+      "output": "'MiklosPost.Additive.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.snake_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "7d1ed181d11a529d8703f7620c2ac06efab91c9b7a424bee2afd560c344e4740"
+    },
+    "AdditiveAlgebra": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveAlgebra.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveAlgebra.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.8058917080052197,
+      "source_sha256": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+      "source_unchanged": true,
+      "output": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveAlgebra.lean:57:44: warning: unused variable `hn`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveAlgebra.lean:71:5: warning: unused variable `h\u03b2`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'MiklosPost.AdditiveAlgebra.commuting_map_eq_action' does not depend on any axioms\n'MiklosPost.AdditiveAlgebra.commuting_map_is_action' does not depend on any axioms\n'MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.deck_count_identity' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.projected_translation_identity' depends on axioms: [propext, Quot.sound]\n'MiklosPost.AdditiveAlgebra.additive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period' depends on axioms: [propext, Quot.sound]\n",
+      "olean_sha256": "2ecbe3f202ebd43046aa5870f04ffc52756611770099a55a33c245c47e509807"
+    },
+    "AdditivePeriod": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditivePeriod.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditivePeriod.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.32617724998272,
+      "source_sha256": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+      "source_unchanged": true,
+      "output": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditivePeriod.lean:53:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditivePeriod.lean:69:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditivePeriod.lean:82:5: warning: unused variable `hk\u2081`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'MiklosPost.Additive.Config.exists_bounded_translation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.Config.exists_short_translation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "adfcf846d7d9e088562a57ccd5a4f39e85b7e7fc1c73a0e8cf9f7249b035d384"
+    },
+    "AdditiveLift": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveLift.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveLift.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.5761201249842998,
+      "source_sha256": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+      "source_unchanged": true,
+      "output": "'MiklosPost.Additive.liftConfig' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.integer_additive_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.Additive.liftConfig_deck' depends on axioms: [propext, Quot.sound]\n'MiklosPost.Additive.additive_gcd_iff' depends on axioms: [propext]\n'MiklosPost.Additive.nat_coprime_projection_surjective' depends on axioms: [propext, Quot.sound]\n",
+      "olean_sha256": "5af5e547801537f2e2ae5422b0f7bfbc9e7d0e7d020a5aa62190cbe3d4521268"
+    },
+    "AdditiveSeeded": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/AdditiveSeeded.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/AdditiveSeeded.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.6409802909765858,
+      "source_sha256": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+      "source_unchanged": true,
+      "output": "'MiklosPost.additive_seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.additive_published_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "00bdabf12514ebe564e5821911f42a93d6dead85746a76cb8ded1cc9f93730f6"
+    },
+    "GeneralConnected": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralConnected.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.60726895800326,
+      "source_sha256": "0be49c2a8e113b4ba2a1b39b53593cd5a35f3cf5e51adecd531bdd99a8b4015e",
+      "source_unchanged": true,
+      "output": "Try this: abel_nf\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:115:43: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:115:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:115:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nTry this: abel_nf\nTry this: abel_nf\nTry this: abel_nf\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:226:29: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:236:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:238:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:239:36: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:226:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:226:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:236:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:236:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:238:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:238:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:239:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:239:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:242:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:242:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nTry this: abel_nf\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:256:29: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:265:31: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:256:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:256:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:265:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:265:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:275:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:275:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:307:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:307:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:311:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralConnected.lean:311:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.GeneralConnected.Config.extension_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.invariant_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.nat_gcd_three_projection_surjective' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralConnected.zmod_generation' depends on axioms: [propext, Quot.sound]\n",
+      "olean_sha256": "366c7410dfb143cedbf722c36ebec3e4a022e876d66ac4c381e1a72f3047b127"
+    },
+    "GeneralFinite": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralFinite.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralFinite.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.4159463339892682,
+      "source_sha256": "e5386cb087eb3768aa3de3605abbc28af1763a6578368eecec63912685f623f9",
+      "source_unchanged": true,
+      "output": "'MiklosPost.GeneralFinite.pair_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralFinite.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralFinite.uniform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "cfe03498147a6640ac547446f3561f4db0e0e83d576c6527d5e3a97929d4baf9"
+    },
+    "GeneralLocal": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralLocal.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.6765766669996083,
+      "source_sha256": "618d01a3176688cc6899c1775f4ff32c32fdee35c03956d78ad948a05d02791c",
+      "source_unchanged": true,
+      "output": "Try this: abel_nf\nTry this: abel_nf\nTry this: abel_nf\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:124:64: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:126:62: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:127:62: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:124:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:124:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:124:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:126:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:126:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:126:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:127:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:127:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:127:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:416:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:420:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:427:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:437:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:442:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:453:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:469:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralLocal.lean:487:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'MiklosPost.GeneralConnected.Config.no_both_back' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.badUV_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.badUV_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "7721bf5e53faa01f8b787ab65d6739fa61661e4c7e5aec8d4dda6c723606a8af"
+    },
+    "GeneralCyclicBridge": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralCyclicBridge.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCyclicBridge.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.5406220000004396,
+      "source_sha256": "81e1b5259e70b3c539bb4506f2c5f866cbfc095a4c5324dab656e205fd335843",
+      "source_unchanged": true,
+      "output": "'MiklosPost.GeneralCyclicBridge.cyclicConfig' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.cyclicConfig_generation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.word_translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.translation_period_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralCyclicBridge.cyclic_permutation_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "2da71cc08726e3b39549dadb678b64ec130cda17adb5a8f5e96cb1a8e0f0888b"
+    },
+    "GeneralCommutation": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralCommutation.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCommutation.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.552764207997825,
+      "source_sha256": "9fa29138ab8e8574990971a4bcb0f749683f9d7107ad1242ea82c77d875ca387",
+      "source_unchanged": true,
+      "output": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCommutation.lean:16:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.zeroLabel_at':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'MiklosPost.GeneralConnected.Config.snake_label_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.uniform_global' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.all_w_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCommutation.lean:117:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapBC':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCommutation.lean:128:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_swapAB':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralCommutation.lean:139:0: warning: automatically included section variable(s) unused in theorem 'MiklosPost.GeneralConnected.Config.generation_rotate':\n  [Finite G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Finite G] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'MiklosPost.GeneralConnected.Config.badUV_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.uv_flags_of_not_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.all_flags_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "0c36f8d31ffc11a3e33dfbf2419445139dc5870f0d8ba03c1d8a709a5fb270c6"
+    },
+    "GeneralSnakeProduct": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralSnakeProduct.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralSnakeProduct.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.722817833011504,
+      "source_sha256": "507b631496d4416d1739c0b05aad67fe8853bfeff1961e2ab2f4dbee405a16d5",
+      "source_unchanged": true,
+      "output": "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralSnakeProduct.lean:19:6: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\n/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralSnakeProduct.lean:22:6: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nTry this: abel_nf\n'MiklosPost.GeneralSnakeProduct.triple_transitive_of_invariant_labels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MiklosPost.GeneralSnakeProduct.card_eq_product_orders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.mixed_relation_splits' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.invariant_zpow' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.label_preserving_perm_eq_one' depends on axioms: [propext, Quot.sound]\n'MiklosPost.GeneralSnakeProduct.cardinality_of_rectangular_stabilizer' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MiklosPost.GeneralSnakeProduct.nonadditive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "8952a6a54e4dbe5229889875eda42c1269124be267d5d8b6093de53abe99b212"
+    },
+    "GeneralBounds": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralBounds.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralBounds.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.276645334000932,
+      "source_sha256": "ecf67002b59eef2c6583a7b86284fab6ed237f4bc4d2ceb000c019ea2cc83428",
+      "source_unchanged": true,
+      "output": "'MiklosPost.GeneralBounds.positive_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.losing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.V_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.W_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.U_ne_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralBounds.U_order_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "1aea733dd2b2eff909ac7487b113b56fb4e029a93ea5a74c345bf05c0184ad76"
+    },
+    "GeneralStructure": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralStructure.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralStructure.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.7694010420236737,
+      "source_sha256": "dbff7e788969332836006e813f740ac565551de5cf8604e2f0680dfd6020f203",
+      "source_unchanged": true,
+      "output": "'MiklosPost.GeneralConnected.Config.crossFlags_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.GeneralConnected.Config.snake_card_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "cba8d3dc93051c60d712df37dc6182bc1013e6c79e78d4c3a5c4c29a6eebc479"
+    },
+    "GeneralSeeded": {
+      "command": [
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/.tools/elan/toolchains/leanprover--lean4---v4.19.0/bin/lean",
+        "--trust=0",
+        "-o",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/recheck_20261128/olean/GeneralSeeded.olean",
+        "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/GeneralSeeded.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.4531406249734573,
+      "source_sha256": "328196864dacb808b4e77aa82ea7f67a066414cfe222f6e7621bae6cff67a772",
+      "source_unchanged": true,
+      "output": "'MiklosPost.nonadditive_least_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.seeded_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosPost.published_conjecture4_proved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "olean_sha256": "eb8408f80d79c46cbb22f8488faec2d98da6b71ed6f523b6b58493e6b2b5b038"
+    }
+  },
+  "elapsed_seconds": 54.412023000011686
+}

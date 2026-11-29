@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""macOS sandbox-exec adapter for Comparator's Landrun command interface.
+
+This is not Linux Landrun. It enforces read-only source files, no network,
+and writes only to Comparator's explicitly supplied writable directories.
+Unknown options fail closed. No permissive/no-sandbox fallback exists.
+"""
+import json
+import os
+from pathlib import Path
+import shutil
+import sys
+
+args = sys.argv[1:]
+rw, passed = [], []
+while args and args[0].startswith("-"):
+    arg = args.pop(0)
+    if arg == "--":
+        break
+    if arg in ("--best-effort", "-ldd", "-add-exec"):
+        continue
+    if arg not in ("--ro", "--rw", "--rwx", "--rox", "--env") or not args:
+        raise SystemExit("Unsupported sandbox adapter option: " + arg)
+    value = args.pop(0)
+    if arg in ("--rw", "--rwx"):
+        rw.append(str(Path(value).resolve()))
+    elif arg == "--env":
+        passed.append(value)
+if not args:
+    raise SystemExit("Missing sandboxed command")
+cmd = shutil.which(args[0])
+if not cmd:
+    raise SystemExit("Executable not found: " + args[0])
+
+# Path strings use JSON-compatible escaping for the sandbox Scheme syntax.
+profile = '(version 1)(deny default)(allow file-read*)(allow process*)(allow sysctl-read)(allow mach-lookup)'
+for path in rw:
+    if path == "/dev":
+        profile += '(allow file-write* (literal "/dev/null") (literal "/dev/tty") (literal "/dev/stdout") (literal "/dev/stderr") (literal "/dev/fd/1") (literal "/dev/fd/2"))'
+    else:
+        profile += '(allow file-write* (subpath ' + json.dumps(path, ensure_ascii=False) + '))'
+env = {key: os.environ[key] for key in passed if key in os.environ}
+os.execve("/usr/bin/sandbox-exec", ["sandbox-exec", "-p", profile, cmd] + args[1:], env)

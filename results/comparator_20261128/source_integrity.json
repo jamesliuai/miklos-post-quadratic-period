@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "proof_sources": {
+    "QuadraticPeriod.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "ExactCover.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "SeedBridge.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditiveLocal.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditiveConnected.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditiveAlgebra.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditivePeriod.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditiveLift.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "AdditiveSeeded.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralConnected.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralFinite.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralLocal.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralCyclicBridge.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralCommutation.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralSnakeProduct.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralBounds.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralStructure.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "GeneralSeeded.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    },
+    "PaperStatementAudit.lean": {
+      "original_unchanged": true,
+      "audit_copy_matches": true
+    }
+  },
+  "independent_agent_reviewed_same_challenge_and_solution": true
+}

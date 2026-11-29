@@ -1,0 +1,33 @@
+{
+  "command": [
+    "sh",
+    "scripts/lean.sh",
+    "env",
+    "lean",
+    "AdditiveSeeded.lean"
+  ],
+  "exit_code": 0,
+  "theorems": {
+    "MiklosPost.additive_seeded_period_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MiklosPost.additive_published_period_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "AdditiveSeeded.lean": "d471aff912c0f576767500aa27463ac8216be763b53fa46013fa783ad1083162",
+    "AdditiveLift.lean": "56f0b090955399df5f61681765fecca7e273cd64ecab99bc78730c1898db58a4",
+    "AdditivePeriod.lean": "8866619c262ff634d172a06d25a4174b90c42bb7c59a7c3f8d1a9168b18ec260",
+    "AdditiveAlgebra.lean": "53246270f22c4571b385a84d1f1f02cb90c8dd8d68b90879bba581a1677efebb",
+    "AdditiveConnected.lean": "ad4c5465a316f205d8d7c4c841ad2eccc084245a4cbaa72c93e19b9d18646624",
+    "AdditiveLocal.lean": "837ee0faec4d56c522f38cd678c11434946157d20ffccd37dc4071db10f9d58b",
+    "SeedBridge.lean": "cc737067109f2911a0236de27747b6c23d46f0abbf996ab0096b3048565624c7",
+    "QuadraticPeriod.lean": "a00f5993a1380cdc81c197cf50e6c62e950ee7a8e0368cc34603dcb8ac7c4bd6"
+  },
+  "scope": "All seeds for the additive subclass c=a+b. Original Conjecture4 unresolved."
+}

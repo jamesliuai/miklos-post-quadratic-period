@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "verdict": "PASS for intended Conjecture 4, subject to documented interpretation and trust assumptions",
+  "comparator_pass": true,
+  "nanoda_replay_pass": true,
+  "lean_kernel_replay_pass": true,
+  "independent_second_agent_pass": true,
+  "negative_controls": {
+    "mismatch_control": {
+      "passed": true,
+      "rejection": "Challenge and solution theorem statement do not match: 'MiklosPostOriginal.quadratic_period'",
+      "exit_code": 1
+    },
+    "axiom_control": {
+      "passed": true,
+      "rejection": "Illegal axiom detected: 'MiklosPostOriginal.forbidden_assumption'",
+      "exit_code": 1
+    }
+  },
+  "independent_agent_review_of_comparator_execution_pass": true,
+  "sandbox_controls_pass": true,
+  "proof_sources_unchanged": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "platform": "Official pre-v25 Comparator algorithm compiled with Lean 4.19.0; custom macOS sandbox-exec adapter",
+  "stock_linux_sandbox_workflow": false,
+  "paper_interpretation": "Recurrence (1), negative-index seeds, and positive least eventual periods; equation (3) contains an indexing typo",
+  "unconditional_100_percent_certification": false
+}

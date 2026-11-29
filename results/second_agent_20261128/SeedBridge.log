@@ -1,0 +1,6 @@
+'MiklosPost.valid_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.play_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.eventual_to_cyclic' depends on axioms: [propext, Quot.sound]
+'MiklosPost.cyclic_to_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.integer_period_to_eventual' depends on axioms: [propext, Quot.sound]
+'MiklosPost.conjecture4_iff_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]

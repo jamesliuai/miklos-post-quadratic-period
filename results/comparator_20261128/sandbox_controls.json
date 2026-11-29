@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/comparator_20261128/bin/landrun",
+    "--rwx",
+    "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/comparator_20261128/project/.lake",
+    "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3",
+    "-c",
+    "\nimport errno,json,socket,sys\nprotected,allowed=sys.argv[1:]\nresult={}\ntry:\n with open(protected,\"a\") as f: f.write(\"sandbox failed\\n\")\n result[\"protected_write_denied\"]=False\nexcept OSError as e:\n result[\"protected_write_denied\"]=e.errno in (errno.EPERM,errno.EACCES)\nwith open(allowed,\"w\") as f: f.write(\"allowed\\n\")\nresult[\"build_write_allowed\"]=True\ntry:\n with socket.socket() as s: s.bind((\"127.0.0.1\",0))\n result[\"network_denied\"]=False\nexcept OSError as e:\n result[\"network_denied\"]=e.errno in (errno.EPERM,errno.EACCES)\nprint(json.dumps(result))\nassert all(result.values())\n",
+    "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/comparator_20261128/protected_control.txt",
+    "/Users/james/Documents/ChatGPT/Mikl\u00f3s\u2013Post quadratic period conjecture/results/comparator_20261128/project/.lake/allowed_control.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"protected_write_denied\": true, \"build_write_allowed\": true, \"network_denied\": true}\n",
+  "stderr": "",
+  "protected_content_unchanged": true
+}

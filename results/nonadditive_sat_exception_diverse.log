@@ -1,0 +1,10 @@
+case=0 initial=840 best=33 p=3780
+case=10 initial=661 best=18 p=3780
+case=20 initial=774 best=25 p=3780
+case=30 initial=1050 best=34 p=5000
+case=40 initial=861 best=25 p=5000
+case=50 initial=1082 best=33 p=5000
+case=60 initial=1594 best=47 p=6306
+case=70 initial=1105 best=19 p=6306
+case=80 initial=1099 best=94 p=6306
+DONE cases=90

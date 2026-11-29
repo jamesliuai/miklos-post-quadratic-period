@@ -1,0 +1,12 @@
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/AdditiveAlgebra.lean:57:44: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/Users/james/Documents/ChatGPT/Miklós–Post quadratic period conjecture/AdditiveAlgebra.lean:71:5: warning: unused variable `hβ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'MiklosPost.AdditiveAlgebra.commuting_map_eq_action' does not depend on any axioms
+'MiklosPost.AdditiveAlgebra.commuting_map_is_action' does not depend on any axioms
+'MiklosPost.AdditiveAlgebra.deck_forces_fixed_displacements' depends on axioms: [propext, Quot.sound]
+'MiklosPost.AdditiveAlgebra.reverse_deck_sign_impossible' depends on axioms: [propext, Quot.sound]
+'MiklosPost.AdditiveAlgebra.deck_count_identity' depends on axioms: [propext, Quot.sound]
+'MiklosPost.AdditiveAlgebra.projected_translation_identity' depends on axioms: [propext, Quot.sound]
+'MiklosPost.AdditiveAlgebra.additive_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiklosPost.AdditiveAlgebra.zero_translation_projects_to_period' depends on axioms: [propext, Quot.sound]

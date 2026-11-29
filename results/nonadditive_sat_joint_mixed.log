@@ -1,0 +1,11 @@
+mode=mixed p=12 fixed1=1 unsat sec=0.00388463
+mode=mixed p=16 fixed1=1 unsat sec=0.00352704
+mode=mixed p=20 fixed1=1 unsat sec=0.00849917
+mode=mixed p=24 fixed1=1 unsat sec=0.0141833
+mode=mixed p=30 fixed1=1 unsat sec=0.0448245
+mode=mixed p=36 fixed1=1 unsat sec=0.0859225
+mode=mixed p=40 fixed1=1 unsat sec=0.148146
+mode=mixed p=48 fixed1=1 unsat sec=0.342935
+mode=mixed p=54 fixed1=1 unsat sec=0.6303
+mode=mixed p=60 fixed1=1 unsat sec=1.01079
+mode=mixed p=72 fixed1=1 unknown sec=5.00273
